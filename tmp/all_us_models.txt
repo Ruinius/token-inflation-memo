@@ -1,0 +1,912 @@
+
+=========================================
+Organization: OpenAI
+=========================================
+Model: chatgpt-4o-latest-20250326
+  Text rating: 1443.02 (Rank 53)
+  Coding rating: 1468.85 (Rank 74)
+  Input Price per Million: $5
+  Output Price per Million: $15
+  Context Length: 128000
+  URL: https://x.com/OpenAI/status/1905331956856050135
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-3.5-turbo-0125
+  Text rating: 1223.26 (Rank 279)
+  Coding rating: 1272.63 (Rank 271)
+  Input Price per Million: $0.5
+  Output Price per Million: $1.5
+  Context Length: 16385
+  URL: https://platform.openai.com/docs/models/gpt-3-5-turbo
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-3.5-turbo-1106
+  Text rating: 1201.65 (Rank 290)
+  Coding rating: 1259.98 (Rank 279)
+  Input Price per Million: $1
+  Output Price per Million: $2
+  Context Length: 16385
+  URL: https://platform.openai.com/docs/models/gpt-3-5
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-4-0125-preview
+  Text rating: 1312.37 (Rank 218)
+  Coding rating: 1330.58 (Rank 233)
+  Input Price per Million: $10
+  Output Price per Million: $30
+  Context Length: 128000
+  URL: https://openai.com/blog/new-models-and-developer-products-announced-at-devday
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-4-0314
+  Text rating: 1286.06 (Rank 241)
+  Coding rating: 1327.31 (Rank 236)
+  Input Price per Million: $30
+  Output Price per Million: $60
+  Context Length: 8191
+  URL: https://openai.com/research/gpt-4
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-4-0613
+  Text rating: 1274.2 (Rank 251)
+  Coding rating: 1312.15 (Rank 241)
+  Input Price per Million: $30
+  Output Price per Million: $60
+  Context Length: 8192
+  URL: https://platform.openai.com/docs/models/gpt-4-and-gpt-4-turbo
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-4-1106-preview
+  Text rating: 1312.03 (Rank 219)
+  Coding rating: 1338.22 (Rank 227)
+  Input Price per Million: $10
+  Output Price per Million: $30
+  Context Length: 128000
+  URL: https://openai.com/blog/new-models-and-developer-products-announced-at-devday
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-4-turbo-2024-04-09
+  Text rating: 1323.55 (Rank 199)
+  Coding rating: 1346.43 (Rank 219)
+  Input Price per Million: $10
+  Output Price per Million: $30
+  Context Length: 128000
+  URL: https://platform.openai.com/docs/models/gpt-4-turbo-and-gpt-4
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-4.1-2025-04-14
+  Text rating: 1413.29 (Rank 94)
+  Coding rating: 1455.91 (Rank 97)
+  Input Price per Million: $2
+  Output Price per Million: $8
+  Context Length: 1047576
+  URL: https://openai.com/index/gpt-4-1/
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-4.1-mini-2025-04-14
+  Text rating: 1382.32 (Rank 135)
+  Coding rating: 1432.68 (Rank 127)
+  Input Price per Million: $0.4
+  Output Price per Million: $1.6
+  Context Length: 1047576
+  URL: https://openai.com/index/gpt-4-1/
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-4.1-nano-2025-04-14
+  Text rating: 1321.7 (Rank 204)
+  Coding rating: 1373.4 (Rank 185)
+  Input Price per Million: $0.1
+  Output Price per Million: $0.4
+  Context Length: 1047576
+  URL: https://openai.com/index/gpt-4-1/
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-4.5-preview-2025-02-27
+  Text rating: 1444.38 (Rank 51)
+  Coding rating: 1458.61 (Rank 92)
+  Input Price per Million: $75
+  Output Price per Million: $150
+  Context Length: 128000
+  URL: https://openai.com/index/introducing-gpt-4-5/
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-4o-2024-05-13
+  Text rating: 1345.36 (Rank 176)
+  Coding rating: 1368.49 (Rank 192)
+  Input Price per Million: $5
+  Output Price per Million: $15
+  Context Length: 128000
+  URL: https://openai.com/index/hello-gpt-4o/
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-4o-2024-08-06
+  Text rating: 1334.6 (Rank 188)
+  Coding rating: 1359.98 (Rank 203)
+  Input Price per Million: $2.5
+  Output Price per Million: $10
+  Context Length: 128000
+  URL: https://platform.openai.com/docs/models/gpt-4o
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-4o-mini-2024-07-18
+  Text rating: 1317.39 (Rank 212)
+  Coding rating: 1348.39 (Rank 217)
+  Input Price per Million: $0.15
+  Output Price per Million: $0.6
+  Context Length: 128000
+  URL: https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-5-chat
+  Text rating: 1426.56 (Rank 71)
+  Coding rating: 1463.16 (Rank 86)
+  Input Price per Million: $1.25
+  Output Price per Million: $10
+  Context Length: 128000
+  URL: https://platform.openai.com/docs/models/gpt-5-chat-latest
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-5-high
+  Text rating: 1433.67 (Rank 63)
+  Coding rating: 1466.71 (Rank 78)
+  Input Price per Million: $1.25
+  Output Price per Million: $10
+  Context Length: 400000
+  URL: https://platform.openai.com/docs/models/gpt-5
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-5-mini-high
+  Text rating: 1390.02 (Rank 124)
+  Coding rating: 1429.32 (Rank 134)
+  Input Price per Million: $0.25
+  Output Price per Million: $2
+  Context Length: 400000
+  URL: https://platform.openai.com/docs/models/gpt-5-mini
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-5-nano-high
+  Text rating: 1337.25 (Rank 182)
+  Coding rating: 1381.48 (Rank 181)
+  Input Price per Million: $0.05
+  Output Price per Million: $0.4
+  Context Length: 400000
+  URL: https://platform.openai.com/docs/models/gpt-5-nano
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-5.1
+  Text rating: 1438.9 (Rank 57)
+  Coding rating: 1474.06 (Rank 69)
+  Input Price per Million: $1.25
+  Output Price per Million: $10
+  Context Length: 400000
+  URL: https://openai.com/index/gpt-5-1/
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-5.1-high
+  Text rating: 1454.86 (Rank 36)
+  Coding rating: 1490.53 (Rank 53)
+  Input Price per Million: $1.25
+  Output Price per Million: $10
+  Context Length: 400000
+  URL: https://openai.com/index/gpt-5-1/
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-5.2
+  Text rating: 1435.81 (Rank 60)
+  Coding rating: 1486.45 (Rank 56)
+  Input Price per Million: $1.75
+  Output Price per Million: $14
+  Context Length: 400000
+  URL: https://openai.com/index/introducing-gpt-5-2
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-5.2-chat-latest-20260210
+  Text rating: 1477.04 (Rank 13)
+  Coding rating: 1516.39 (Rank 19)
+  Input Price per Million: $1.75
+  Output Price per Million: $14
+  Context Length: 128000
+  URL: https://developers.openai.com/api/docs/models/gpt-5.2-chat-latest
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-5.2-high
+  Text rating: 1439.37 (Rank 56)
+  Coding rating: 1492.87 (Rank 49)
+  Input Price per Million: $1.75
+  Output Price per Million: $14
+  Context Length: 400000
+  URL: https://openai.com/index/introducing-gpt-5-2
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-5.3-chat-latest
+  Text rating: 1449.15 (Rank 45)
+  Coding rating: 1497.22 (Rank 44)
+  Input Price per Million: $1.75
+  Output Price per Million: $14
+  Context Length: 128000
+  URL: https://openai.com/index/gpt-5-3-instant/
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-5.4
+  Text rating: 1467.41 (Rank 24)
+  Coding rating: 1513.84 (Rank 21)
+  Input Price per Million: $2.5
+  Output Price per Million: $15
+  Context Length: 1050000
+  URL: https://platform.openai.com/docs/models/gpt-5.4
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-5.4-high
+  Text rating: 1479.6 (Rank 10)
+  Coding rating: 1525.48 (Rank 8)
+  Input Price per Million: $2.5
+  Output Price per Million: $15
+  Context Length: 1050000
+  URL: https://platform.openai.com/docs/models/gpt-5.4
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-5.4-mini-high
+  Text rating: 1453.58 (Rank 39)
+  Coding rating: 1501.24 (Rank 38)
+  Input Price per Million: $0.75
+  Output Price per Million: $4.5
+  Context Length: 400000
+  URL: https://openai.com/index/introducing-gpt-5-4-mini-and-nano/
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-5.4-nano-high
+  Text rating: 1405.65 (Rank 104)
+  Coding rating: 1463.45 (Rank 84)
+  Input Price per Million: $0.2
+  Output Price per Million: $1.25
+  Context Length: 400000
+  URL: https://openai.com/index/introducing-gpt-5-4-mini-and-nano/
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-5.5
+  Text rating: 1477.99 (Rank 11)
+  Coding rating: 1509.42 (Rank 29)
+  Input Price per Million: $5
+  Output Price per Million: $30
+  Context Length: 1050000
+  URL: https://openai.com/index/introducing-gpt-5-5/
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-5.5-high
+  Text rating: 1481.32 (Rank 8)
+  Coding rating: 1513.05 (Rank 23)
+  Input Price per Million: $5
+  Output Price per Million: $30
+  Context Length: 1050000
+  URL: https://openai.com/index/introducing-gpt-5-5/
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-5.5-instant
+  Text rating: 1472.07 (Rank 21)
+  Coding rating: 1512.96 (Rank 24)
+  Input Price per Million: $5
+  Output Price per Million: $30
+  Context Length: 1050000
+  URL: https://openai.com/index/gpt-5-5-instant
+  License: Proprietary
+--------------------------------------------------
+Model: gpt-oss-120b
+  Text rating: 1352.95 (Rank 163)
+  Coding rating: 1390.29 (Rank 167)
+  Input Price per Million: $0.039
+  Output Price per Million: $0.18
+  Context Length: 131072
+  URL: https://openai.com/index/introducing-gpt-oss/
+  License: Apache 2.0
+--------------------------------------------------
+Model: gpt-oss-20b
+  Text rating: 1317.18 (Rank 213)
+  Coding rating: 1368.74 (Rank 190)
+  Input Price per Million: $0.03
+  Output Price per Million: $0.14
+  Context Length: 131072
+  URL: https://openai.com/index/introducing-gpt-oss/
+  License: Apache 2.0
+--------------------------------------------------
+Model: o1-2024-12-17
+  Text rating: 1401.73 (Rank 109)
+  Coding rating: 1432.41 (Rank 129)
+  Input Price per Million: $15
+  Output Price per Million: $60
+  Context Length: 200000
+  URL: https://openai.com/index/o1-and-new-tools-for-developers/
+  License: Proprietary
+--------------------------------------------------
+Model: o1-mini
+  Text rating: 1336.83 (Rank 184)
+  Coding rating: 1387.42 (Rank 171)
+  Input Price per Million: $1.1
+  Output Price per Million: $4.4
+  Context Length: None
+  URL: https://platform.openai.com/docs/models/o1
+  License: Proprietary
+--------------------------------------------------
+Model: o1-preview
+  Text rating: 1388 (Rank 127)
+  Coding rating: 1416.45 (Rank 145)
+  Input Price per Million: $15
+  Output Price per Million: $60
+  Context Length: None
+  URL: https://platform.openai.com/docs/models/o1
+  License: Proprietary
+--------------------------------------------------
+Model: o3-2025-04-16
+  Text rating: 1431.01 (Rank 67)
+  Coding rating: 1458.01 (Rank 93)
+  Input Price per Million: $2
+  Output Price per Million: $8
+  Context Length: 200000
+  URL: https://openai.com/index/introducing-o3-and-o4-mini/
+  License: Proprietary
+--------------------------------------------------
+Model: o3-mini
+  Text rating: 1347.48 (Rank 169)
+  Coding rating: 1415.37 (Rank 147)
+  Input Price per Million: $1.1
+  Output Price per Million: $4.4
+  Context Length: 200000
+  URL: https://openai.com/index/openai-o3-mini/
+  License: Proprietary
+--------------------------------------------------
+Model: o3-mini-high
+  Text rating: 1363.29 (Rank 152)
+  Coding rating: 1434.33 (Rank 123)
+  Input Price per Million: $1.1
+  Output Price per Million: $4.4
+  Context Length: 200000
+  URL: https://platform.openai.com/docs/guides/reasoning#reasoning-effort
+  License: Proprietary
+--------------------------------------------------
+Model: o4-mini-2025-04-16
+  Text rating: 1389.81 (Rank 125)
+  Coding rating: 1431.42 (Rank 131)
+  Input Price per Million: $1.1
+  Output Price per Million: $4.4
+  Context Length: 200000
+  URL: https://openai.com/index/introducing-o3-and-o4-mini/
+  License: Proprietary
+--------------------------------------------------
+
+=========================================
+Organization: Anthropic
+=========================================
+Model: claude-3-5-haiku-20241022
+  Text rating: 1323.05 (Rank 202)
+  Coding rating: 1383.92 (Rank 180)
+  Input Price per Million: $0.8
+  Output Price per Million: $4
+  Context Length: 200000
+  URL: https://www.anthropic.com/news/3-5-models-and-computer-use
+  License: Proprietary
+--------------------------------------------------
+Model: claude-3-5-sonnet-20240620
+  Text rating: 1341.92 (Rank 179)
+  Coding rating: 1396.98 (Rank 161)
+  Input Price per Million: $3
+  Output Price per Million: $15
+  Context Length: 200000
+  URL: https://www.anthropic.com/news/claude-3-5-sonnet
+  License: Proprietary
+--------------------------------------------------
+Model: claude-3-5-sonnet-20241022
+  Text rating: 1372.17 (Rank 145)
+  Coding rating: 1433.46 (Rank 124)
+  Input Price per Million: $3
+  Output Price per Million: $15
+  Context Length: 200000
+  URL: https://www.anthropic.com/news/3-5-models-and-computer-use
+  License: Proprietary
+--------------------------------------------------
+Model: claude-3-7-sonnet-20250219
+  Text rating: 1370.64 (Rank 146)
+  Coding rating: 1428.86 (Rank 135)
+  Input Price per Million: $3
+  Output Price per Million: $15
+  Context Length: 200000
+  URL: https://www.anthropic.com/news/claude-3-7-sonnet
+  License: Proprietary
+--------------------------------------------------
+Model: claude-3-7-sonnet-20250219-thinking-32k
+  Text rating: 1386.69 (Rank 131)
+  Coding rating: 1450.51 (Rank 102)
+  Input Price per Million: $3
+  Output Price per Million: $15
+  Context Length: 200000
+  URL: https://www.anthropic.com/news/claude-3-7-sonnet
+  License: Proprietary
+--------------------------------------------------
+Model: claude-3-haiku-20240307
+  Text rating: 1260.3 (Rank 261)
+  Coding rating: 1299.29 (Rank 255)
+  Input Price per Million: $0.25
+  Output Price per Million: $1.25
+  Context Length: 200000
+  URL: https://www.anthropic.com/news/claude-3-family
+  License: Proprietary
+--------------------------------------------------
+Model: claude-3-opus-20240229
+  Text rating: 1321.01 (Rank 205)
+  Coding rating: 1352.8 (Rank 213)
+  Input Price per Million: $15
+  Output Price per Million: $75
+  Context Length: 200000
+  URL: https://www.anthropic.com/news/claude-3-family
+  License: Proprietary
+--------------------------------------------------
+Model: claude-3-sonnet-20240229
+  Text rating: 1280.11 (Rank 246)
+  Coding rating: 1316.25 (Rank 238)
+  Input Price per Million: $3
+  Output Price per Million: $15
+  Context Length: 200000
+  URL: https://www.anthropic.com/news/claude-3-family
+  License: Proprietary
+--------------------------------------------------
+Model: claude-haiku-4-5-20251001
+  Text rating: 1409.96 (Rank 99)
+  Coding rating: 1478.61 (Rank 64)
+  Input Price per Million: $1
+  Output Price per Million: $5
+  Context Length: 200000
+  URL: https://www.anthropic.com/news/claude-haiku-4-5
+  License: Proprietary
+--------------------------------------------------
+Model: claude-opus-4-1-20250805
+  Text rating: 1446.89 (Rank 48)
+  Coding rating: 1505.02 (Rank 34)
+  Input Price per Million: $15
+  Output Price per Million: $75
+  Context Length: 200000
+  URL: https://www.anthropic.com/news/claude-opus-4-1
+  License: Proprietary
+--------------------------------------------------
+Model: claude-opus-4-1-20250805-thinking-16k
+  Text rating: 1448.91 (Rank 46)
+  Coding rating: 1512.77 (Rank 25)
+  Input Price per Million: $15
+  Output Price per Million: $75
+  Context Length: 200000
+  URL: https://www.anthropic.com/news/claude-opus-4-1
+  License: Proprietary
+--------------------------------------------------
+Model: claude-opus-4-20250514
+  Text rating: 1412.03 (Rank 95)
+  Coding rating: 1463.33 (Rank 85)
+  Input Price per Million: $15
+  Output Price per Million: $75
+  Context Length: 200000
+  URL: https://www.anthropic.com/news/claude-4
+  License: Proprietary
+--------------------------------------------------
+Model: claude-opus-4-20250514-thinking-16k
+  Text rating: 1423.99 (Rank 75)
+  Coding rating: 1497.77 (Rank 42)
+  Input Price per Million: $15
+  Output Price per Million: $75
+  Context Length: 200000
+  URL: https://www.anthropic.com/news/claude-4
+  License: Proprietary
+--------------------------------------------------
+Model: claude-opus-4-5-20251101
+  Text rating: 1468.11 (Rank 23)
+  Coding rating: 1520.11 (Rank 13)
+  Input Price per Million: $5
+  Output Price per Million: $25
+  Context Length: 200000
+  URL: https://www.anthropic.com/news/claude-opus-4-5
+  License: Proprietary
+--------------------------------------------------
+Model: claude-opus-4-5-20251101-thinking-32k
+  Text rating: 1472.6 (Rank 19)
+  Coding rating: 1530.21 (Rank 5)
+  Input Price per Million: $5
+  Output Price per Million: $25
+  Context Length: 200000
+  URL: https://www.anthropic.com/news/claude-opus-4-5
+  License: Proprietary
+--------------------------------------------------
+Model: claude-opus-4-6
+  Text rating: 1498.06 (Rank 3)
+  Coding rating: 1547.55 (Rank 4)
+  Input Price per Million: $5
+  Output Price per Million: $25
+  Context Length: 1000000
+  URL: https://www.anthropic.com/news/claude-opus-4-6
+  License: Proprietary
+--------------------------------------------------
+Model: claude-opus-4-6-thinking
+  Text rating: 1501.98 (Rank 1)
+  Coding rating: 1551.4 (Rank 3)
+  Input Price per Million: $5
+  Output Price per Million: $25
+  Context Length: 1000000
+  URL: https://www.anthropic.com/news/claude-opus-4-6
+  License: Proprietary
+--------------------------------------------------
+Model: claude-opus-4-7
+  Text rating: 1492.39 (Rank 4)
+  Coding rating: 1552.45 (Rank 2)
+  Input Price per Million: $5
+  Output Price per Million: $25
+  Context Length: 1000000
+  URL: https://www.anthropic.com/news/claude-opus-4-7
+  License: Proprietary
+--------------------------------------------------
+Model: claude-opus-4-7-thinking
+  Text rating: 1500.25 (Rank 2)
+  Coding rating: 1558.99 (Rank 1)
+  Input Price per Million: $5
+  Output Price per Million: $25
+  Context Length: 1000000
+  URL: https://www.anthropic.com/news/claude-opus-4-7
+  License: Proprietary
+--------------------------------------------------
+Model: claude-sonnet-4-20250514
+  Text rating: 1388.53 (Rank 126)
+  Coding rating: 1448.09 (Rank 105)
+  Input Price per Million: $3
+  Output Price per Million: $15
+  Context Length: 1000000
+  URL: https://www.anthropic.com/news/claude-4
+  License: Proprietary
+--------------------------------------------------
+Model: claude-sonnet-4-20250514-thinking-32k
+  Text rating: 1398.84 (Rank 112)
+  Coding rating: 1472.56 (Rank 70)
+  Input Price per Million: $3
+  Output Price per Million: $15
+  Context Length: 1000000
+  URL: https://www.anthropic.com/news/claude-4
+  License: Proprietary
+--------------------------------------------------
+Model: claude-sonnet-4-5-20250929
+  Text rating: 1453.92 (Rank 38)
+  Coding rating: 1513.19 (Rank 22)
+  Input Price per Million: $3
+  Output Price per Million: $15
+  Context Length: 200000
+  URL: https://www.anthropic.com/news/claude-sonnet-4-5
+  License: Proprietary
+--------------------------------------------------
+Model: claude-sonnet-4-5-20250929-thinking-32k
+  Text rating: 1453.95 (Rank 37)
+  Coding rating: 1518.81 (Rank 14)
+  Input Price per Million: $3
+  Output Price per Million: $15
+  Context Length: 200000
+  URL: https://www.anthropic.com/news/claude-sonnet-4-5
+  License: Proprietary
+--------------------------------------------------
+Model: claude-sonnet-4-6
+  Text rating: 1468.33 (Rank 22)
+  Coding rating: 1521.93 (Rank 11)
+  Input Price per Million: $3
+  Output Price per Million: $15
+  Context Length: 1000000
+  URL: https://www.anthropic.com/news/claude-sonnet-4-6
+  License: Proprietary
+--------------------------------------------------
+
+=========================================
+Organization: Google
+=========================================
+Model: gemini-1.5-flash-001
+  Text rating: 1285.64 (Rank 243)
+  Coding rating: 1309.58 (Rank 245)
+  Input Price per Million: $0.075
+  Output Price per Million: $0.3
+  Context Length: 1048576
+  URL: https://aistudio.google.com/app/prompts/new_chat?model=gemini-1.5-flash
+  License: Proprietary
+--------------------------------------------------
+Model: gemini-1.5-flash-002
+  Text rating: 1309.14 (Rank 222)
+  Coding rating: 1316.11 (Rank 239)
+  Input Price per Million: $0.075
+  Output Price per Million: $0.3
+  Context Length: 1048576
+  URL: https://aistudio.google.com/app/prompts/new_chat?instructions=lmsys&model=gemini-1.5-flash-002
+  License: Proprietary
+--------------------------------------------------
+Model: gemini-1.5-flash-8b-001
+  Text rating: 1258.36 (Rank 263)
+  Coding rating: 1272.18 (Rank 272)
+  Input Price per Million: $0.075
+  Output Price per Million: $0.3
+  Context Length: 1048576
+  URL: https://aistudio.google.com/app/prompts/new_chat?instructions=lmsys&model=gemini-1.5-flash-8b
+  License: Proprietary
+--------------------------------------------------
+Model: gemini-1.5-pro-001
+  Text rating: 1323.05 (Rank 201)
+  Coding rating: 1346.84 (Rank 218)
+  Input Price per Million: $3.5
+  Output Price per Million: $10.5
+  Context Length: 2097152
+  URL: https://aistudio.google.com/app/prompts/new_chat?model=gemini-1.5-pro
+  License: Proprietary
+--------------------------------------------------
+Model: gemini-1.5-pro-002
+  Text rating: 1350.84 (Rank 164)
+  Coding rating: 1356.34 (Rank 208)
+  Input Price per Million: $3.5
+  Output Price per Million: $10.5
+  Context Length: 2097152
+  URL: https://aistudio.google.com/app/prompts/new_chat?instructions=lmsys&model=gemini-1.5-pro-002
+  License: Proprietary
+--------------------------------------------------
+Model: gemini-2.0-flash-001
+  Text rating: 1360.32 (Rank 155)
+  Coding rating: 1365.25 (Rank 197)
+  Input Price per Million: $0.1
+  Output Price per Million: $0.4
+  Context Length: 1000000
+  URL: https://aistudio.google.com/app/prompts/new_chat?instructions=lmsys-1121&model=gemini-2.0-flash-001
+  License: Proprietary
+--------------------------------------------------
+Model: gemini-2.0-flash-lite-preview-02-05
+  Text rating: 1353.23 (Rank 162)
+  Coding rating: 1343.25 (Rank 222)
+  Input Price per Million: $0.075
+  Output Price per Million: $0.3
+  Context Length: 1048576
+  URL: https://aistudio.google.com/prompts/new_chat?model=gemini-2.0-flash-lite
+  License: Proprietary
+--------------------------------------------------
+Model: gemini-2.5-flash
+  Text rating: 1410.69 (Rank 98)
+  Coding rating: 1423 (Rank 140)
+  Input Price per Million: $0.3
+  Output Price per Million: $2.5
+  Context Length: 1048576
+  URL: http://aistudio.google.com/app/prompts/new_chat?model=gemini-2.5-flash
+  License: Proprietary
+--------------------------------------------------
+Model: gemini-2.5-flash-lite-preview-06-17-thinking
+  Text rating: 1374.59 (Rank 141)
+  Coding rating: 1383.95 (Rank 178)
+  Input Price per Million: $0.1
+  Output Price per Million: $0.4
+  Context Length: 1048576
+  URL: http://aistudio.google.com/app/prompts/new_chat?model=gemini-2.5-flash-lite-preview-06-17
+  License: Proprietary
+--------------------------------------------------
+Model: gemini-2.5-flash-lite-preview-09-2025-no-thinking
+  Text rating: 1379.76 (Rank 137)
+  Coding rating: 1397.49 (Rank 160)
+  Input Price per Million: $0.1
+  Output Price per Million: $0.4
+  Context Length: 1048576
+  URL: https://developers.googleblog.com/en/continuing-to-bring-you-our-latest-models-with-an-improved-gemini-2-5-flash-and-flash-lite-release/
+  License: Proprietary
+--------------------------------------------------
+Model: gemini-2.5-flash-preview-09-2025
+  Text rating: 1404.63 (Rank 105)
+  Coding rating: 1428.12 (Rank 136)
+  Input Price per Million: $0.3
+  Output Price per Million: $2.5
+  Context Length: 1048576
+  URL: https://developers.googleblog.com/en/continuing-to-bring-you-our-latest-models-with-an-improved-gemini-2-5-flash-and-flash-lite-release/
+  License: Proprietary
+--------------------------------------------------
+Model: gemini-2.5-pro
+  Text rating: 1446.42 (Rank 49)
+  Coding rating: 1465.3 (Rank 81)
+  Input Price per Million: $1.25
+  Output Price per Million: $10
+  Context Length: 1048576
+  URL: http://aistudio.google.com/app/prompts/new_chat?model=gemini-2.5-pro
+  License: Proprietary
+--------------------------------------------------
+Model: gemini-3-flash
+  Text rating: 1473.32 (Rank 17)
+  Coding rating: 1509.03 (Rank 30)
+  Input Price per Million: $0.5
+  Output Price per Million: $3
+  Context Length: 1048576
+  URL: https://blog.google/products/gemini/gemini-3-flash
+  License: Proprietary
+--------------------------------------------------
+Model: gemini-3-flash (thinking-minimal)
+  Text rating: 1462.53 (Rank 28)
+  Coding rating: 1497.61 (Rank 43)
+  Input Price per Million: $0.5
+  Output Price per Million: $3
+  Context Length: 1048576
+  URL: https://blog.google/products/gemini/gemini-3-flash
+  License: Proprietary
+--------------------------------------------------
+Model: gemini-3-pro
+  Text rating: 1485.82 (Rank 7)
+  Coding rating: 1518.6 (Rank 15)
+  Input Price per Million: $2
+  Output Price per Million: $12
+  Context Length: 1048576
+  URL: http://aistudio.google.com/app/prompts/new_chat?model=gemini-3-pro-preview
+  License: Proprietary
+--------------------------------------------------
+Model: gemini-3.1-flash-lite-preview
+  Text rating: 1435.95 (Rank 59)
+  Coding rating: 1462.14 (Rank 89)
+  Input Price per Million: $0.25
+  Output Price per Million: $1.5
+  Context Length: 1048576
+  URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-lite
+  License: Proprietary
+--------------------------------------------------
+Model: gemini-3.1-pro-preview
+  Text rating: 1488.18 (Rank 6)
+  Coding rating: 1524.52 (Rank 10)
+  Input Price per Million: $2
+  Output Price per Million: $12
+  Context Length: 1048576
+  URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/
+  License: Proprietary
+--------------------------------------------------
+Model: gemini-3.5-flash
+  Text rating: 1480.04 (Rank 9)
+  Coding rating: 1507.34 (Rank 31)
+  Input Price per Million: $1.5
+  Output Price per Million: $9
+  Context Length: 1048576
+  URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/
+  License: Proprietary
+--------------------------------------------------
+Model: gemini-advanced-0514
+  Text rating: 1334.73 (Rank 187)
+  Coding rating: 1337.43 (Rank 228)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://gemini.google.com/advanced
+  License: Proprietary
+--------------------------------------------------
+Model: gemini-pro
+  Text rating: 1221.46 (Rank 283)
+  Coding rating: 1246.92 (Rank 287)
+  Input Price per Million: $0.35
+  Output Price per Million: $1.05
+  Context Length: 32760
+  URL: https://blog.google/technology/ai/gemini-api-developers-cloud/
+  License: Proprietary
+--------------------------------------------------
+Model: gemini-pro-dev-api
+  Text rating: 1234.79 (Rank 271)
+  Coding rating: 1237.9 (Rank 293)
+  Input Price per Million: $0.35
+  Output Price per Million: $1.05
+  Context Length: 32760
+  URL: https://aistudio.google.com/app/prompts/new_chat?model=gemini-1.0-pro
+  License: Proprietary
+--------------------------------------------------
+Model: gemma-1.1-2b-it
+  Text rating: 1114.42 (Rank 339)
+  Coding rating: 1170.95 (Rank 322)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://huggingface.co/google/gemma-1.1-2b-it
+  License: Gemma license
+--------------------------------------------------
+Model: gemma-1.1-7b-it
+  Text rating: 1180.48 (Rank 303)
+  Coding rating: 1216.11 (Rank 300)
+  Input Price per Million: $0.03
+  Output Price per Million: $0.09
+  Context Length: 8192
+  URL: https://huggingface.co/google/gemma-1.1-7b-it
+  License: Gemma license
+--------------------------------------------------
+Model: gemma-2-27b-it
+  Text rating: 1288.23 (Rank 238)
+  Coding rating: 1304.85 (Rank 252)
+  Input Price per Million: $0.65
+  Output Price per Million: $0.65
+  Context Length: 8192
+  URL: https://aistudio.google.com/app/prompts/new_chat?model=gemma-2-27b-it
+  License: Gemma license
+--------------------------------------------------
+Model: gemma-2-2b-it
+  Text rating: 1199.25 (Rank 291)
+  Coding rating: 1193.02 (Rank 311)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://aistudio.google.com/app/prompts/new_chat?model=gemma-2-2b-it
+  License: Gemma license
+--------------------------------------------------
+Model: gemma-2-9b-it
+  Text rating: 1265.72 (Rank 257)
+  Coding rating: 1270.63 (Rank 275)
+  Input Price per Million: $0.03
+  Output Price per Million: $0.09
+  Context Length: 8192
+  URL: https://aistudio.google.com/app/prompts/new_chat?model=gemma-2-9b-it
+  License: Gemma license
+--------------------------------------------------
+Model: gemma-2b-it
+  Text rating: 1091.58 (Rank 345)
+  Coding rating: 1135.78 (Rank 337)
+  Input Price per Million: $0.1
+  Output Price per Million: $0.1
+  Context Length: None
+  URL: https://huggingface.co/google/gemma-2b-it
+  License: Gemma license
+--------------------------------------------------
+Model: gemma-3-12b-it
+  Text rating: 1341.86 (Rank 180)
+  Coding rating: 1316.95 (Rank 237)
+  Input Price per Million: $0.04
+  Output Price per Million: $0.13
+  Context Length: 131072
+  URL: http://aistudio.google.com/app/prompts/new_chat?model=gemma-3-12b-it
+  License: Gemma
+--------------------------------------------------
+Model: gemma-3-27b-it
+  Text rating: 1365.75 (Rank 150)
+  Coding rating: 1358.43 (Rank 204)
+  Input Price per Million: $0.08
+  Output Price per Million: $0.16
+  Context Length: 131072
+  URL: http://aistudio.google.com/app/prompts/new_chat?model=gemma-3-27b-it
+  License: Gemma
+--------------------------------------------------
+Model: gemma-3-4b-it
+  Text rating: 1303.23 (Rank 230)
+  Coding rating: 1274.51 (Rank 268)
+  Input Price per Million: $0.04
+  Output Price per Million: $0.08
+  Context Length: 131072
+  URL: http://aistudio.google.com/app/prompts/new_chat?model=gemma-3-4b-it
+  License: Gemma
+--------------------------------------------------
+Model: gemma-3n-e4b-it
+  Text rating: 1318.1 (Rank 209)
+  Coding rating: 1308.69 (Rank 246)
+  Input Price per Million: $0.06
+  Output Price per Million: $0.12
+  Context Length: 32768
+  URL: http://aistudio.google.com/app/prompts/new_chat?model=gemma-3n-e4b-it
+  License: Gemma
+--------------------------------------------------
+Model: gemma-4-26b-a4b
+  Text rating: 1438.42 (Rank 58)
+  Coding rating: 1479.31 (Rank 62)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://aistudio.google.com/app/prompts/new_chat?model=gemma-4-26b-a4b-it
+  License: Apache 2.0
+--------------------------------------------------
+Model: gemma-4-31b
+  Text rating: 1451.36 (Rank 40)
+  Coding rating: 1497.19 (Rank 45)
+  Input Price per Million: $0.14
+  Output Price per Million: $0.4
+  Context Length: 262144
+  URL: https://aistudio.google.com/app/prompts/new_chat?model=gemma-4-31b-it
+  License: Apache 2.0
+--------------------------------------------------
+Model: gemma-7b-it
+  Text rating: 1135.91 (Rank 330)
+  Coding rating: 1166.91 (Rank 323)
+  Input Price per Million: $0.05
+  Output Price per Million: $0.08
+  Context Length: 8192
+  URL: https://huggingface.co/google/gemma-7b-it
+  License: Gemma license
+--------------------------------------------------
+Model: palm-2
+  Text rating: 1136.56 (Rank 329)
+  Coding rating: 1150.84 (Rank 331)
+  Input Price per Million: $0.5
+  Output Price per Million: $0.5
+  Context Length: 25804
+  URL: https://cloud.google.com/vertex-ai/docs/generative-ai/learn/models#foundation_models
+  License: Proprietary
+--------------------------------------------------

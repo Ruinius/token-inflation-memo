@@ -1,0 +1,930 @@
+
+=========================================
+Organization: Alibaba
+=========================================
+Model: qwen-14b-chat
+  Text rating: 1137.49 (Rank 328)
+  Coding rating: 1195.2 (Rank 309)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://huggingface.co/Qwen/Qwen-14B-Chat
+  License: Qianwen LICENSE
+--------------------------------------------------
+Model: qwen-max-0919
+  Text rating: 1317.66 (Rank 211)
+  Coding rating: 1352.16 (Rank 214)
+  Input Price per Million: $1.6
+  Output Price per Million: $6.4
+  Context Length: 32768
+  URL: https://help.aliyun.com/zh/dashscope/developer-reference/model-introduction
+  License: Qwen
+--------------------------------------------------
+Model: qwen-plus-0125
+  Text rating: 1345.98 (Rank 175)
+  Coding rating: 1379.3 (Rank 182)
+  Input Price per Million: $0.4
+  Output Price per Million: $1.2
+  Context Length: 131072
+  URL: https://www.alibabacloud.com/help/en/model-studio/developer-reference/what-is-qwen-llm
+  License: Proprietary
+--------------------------------------------------
+Model: qwen1.5-110b-chat
+  Text rating: 1233.08 (Rank 272)
+  Coding rating: 1278.2 (Rank 265)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://qwenlm.github.io/blog/qwen1.5-110b/
+  License: Qianwen LICENSE
+--------------------------------------------------
+Model: qwen1.5-14b-chat
+  Text rating: 1189.9 (Rank 296)
+  Coding rating: 1237.69 (Rank 294)
+  Input Price per Million: $0.3
+  Output Price per Million: $0.3
+  Context Length: None
+  URL: https://qwenlm.github.io/blog/qwen1.5/
+  License: Qianwen LICENSE
+--------------------------------------------------
+Model: qwen1.5-32b-chat
+  Text rating: 1202.73 (Rank 289)
+  Coding rating: 1259.97 (Rank 280)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://qwenlm.github.io/blog/qwen1.5-32b/
+  License: Qianwen LICENSE
+--------------------------------------------------
+Model: qwen1.5-4b-chat
+  Text rating: 1089.12 (Rank 346)
+  Coding rating: 1129.15 (Rank 339)
+  Input Price per Million: $0.1
+  Output Price per Million: $0.1
+  Context Length: None
+  URL: https://qwenlm.github.io/blog/qwen1.5/
+  License: Qianwen LICENSE
+--------------------------------------------------
+Model: qwen1.5-72b-chat
+  Text rating: 1232.21 (Rank 275)
+  Coding rating: 1273.16 (Rank 270)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://qwenlm.github.io/blog/qwen1.5/
+  License: Qianwen LICENSE
+--------------------------------------------------
+Model: qwen1.5-7b-chat
+  Text rating: 1142.76 (Rank 324)
+  Coding rating: 1207.67 (Rank 303)
+  Input Price per Million: $0.2
+  Output Price per Million: $0.2
+  Context Length: None
+  URL: https://qwenlm.github.io/blog/qwen1.5/
+  License: Qianwen LICENSE
+--------------------------------------------------
+Model: qwen2-72b-instruct
+  Text rating: 1260.76 (Rank 259)
+  Coding rating: 1295.29 (Rank 256)
+  Input Price per Million: $0.9
+  Output Price per Million: $0.9
+  Context Length: 32768
+  URL: https://qwenlm.github.io/blog/qwen2/
+  License: Qianwen LICENSE
+--------------------------------------------------
+Model: qwen2.5-72b-instruct
+  Text rating: 1302.51 (Rank 232)
+  Coding rating: 1355.02 (Rank 210)
+  Input Price per Million: $1.2
+  Output Price per Million: $1.2
+  Context Length: None
+  URL: https://qwenlm.github.io/blog/qwen2.5/
+  License: Qwen
+--------------------------------------------------
+Model: qwen2.5-coder-32b-instruct
+  Text rating: 1270.07 (Rank 255)
+  Coding rating: 1341.52 (Rank 224)
+  Input Price per Million: $0.87
+  Output Price per Million: $0.87
+  Context Length: 32000
+  URL: https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct
+  License: Apache 2.0
+--------------------------------------------------
+Model: qwen2.5-max
+  Text rating: 1374.17 (Rank 142)
+  Coding rating: 1402.65 (Rank 157)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://qwenlm.github.io/blog/qwen2.5-max/
+  License: Proprietary
+--------------------------------------------------
+Model: qwen2.5-plus-1127
+  Text rating: 1314.86 (Rank 215)
+  Coding rating: 1356.67 (Rank 207)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://help.aliyun.com/zh/model-studio/getting-started/models?spm=a2c4g.11186623.0.i7
+  License: Proprietary
+--------------------------------------------------
+Model: qwen3-235b-a22b
+  Text rating: 1374.75 (Rank 140)
+  Coding rating: 1432.97 (Rank 125)
+  Input Price per Million: $0.455
+  Output Price per Million: $1.82
+  Context Length: 131072
+  URL: https://qwenlm.github.io/blog/qwen3/
+  License: Apache 2.0
+--------------------------------------------------
+Model: qwen3-235b-a22b-instruct-2507
+  Text rating: 1422.99 (Rank 77)
+  Coding rating: 1471.81 (Rank 71)
+  Input Price per Million: $0.264
+  Output Price per Million: $1.06
+  Context Length: None
+  URL: https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507
+  License: Apache 2.0
+--------------------------------------------------
+Model: qwen3-235b-a22b-no-thinking
+  Text rating: 1402.97 (Rank 107)
+  Coding rating: 1445.59 (Rank 109)
+  Input Price per Million: $0.455
+  Output Price per Million: $1.82
+  Context Length: 131072
+  URL: https://qwenlm.github.io/blog/qwen3/
+  License: Apache 2.0
+--------------------------------------------------
+Model: qwen3-235b-a22b-thinking-2507
+  Text rating: 1399.48 (Rank 111)
+  Coding rating: 1441.28 (Rank 113)
+  Input Price per Million: $0.1495
+  Output Price per Million: $1.495
+  Context Length: 262144
+  URL: https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507
+  License: Apache 2.0
+--------------------------------------------------
+Model: qwen3-30b-a3b
+  Text rating: 1327.33 (Rank 196)
+  Coding rating: 1386.53 (Rank 173)
+  Input Price per Million: $0.09
+  Output Price per Million: $0.45
+  Context Length: 131072
+  URL: https://qwenlm.github.io/blog/qwen3/
+  License: Apache 2.0
+--------------------------------------------------
+Model: qwen3-30b-a3b-instruct-2507
+  Text rating: 1383.39 (Rank 134)
+  Coding rating: 1439.73 (Rank 115)
+  Input Price per Million: $0.09
+  Output Price per Million: $0.3
+  Context Length: 262144
+  URL: https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507
+  License: Apache 2.0
+--------------------------------------------------
+Model: qwen3-32b
+  Text rating: 1347.16 (Rank 171)
+  Coding rating: 1407.32 (Rank 154)
+  Input Price per Million: $0.08
+  Output Price per Million: $0.28
+  Context Length: 131072
+  URL: https://qwenlm.github.io/blog/qwen3/
+  License: Apache 2.0
+--------------------------------------------------
+Model: qwen3-coder-480b-a35b-instruct
+  Text rating: 1387.39 (Rank 130)
+  Coding rating: 1456.59 (Rank 95)
+  Input Price per Million: $0.4
+  Output Price per Million: $1.6
+  Context Length: 262144
+  URL: https://qwenlm.github.io/blog/qwen3-coder/
+  License: Apache 2.0
+--------------------------------------------------
+Model: qwen3-max-2025-09-23
+  Text rating: 1424.11 (Rank 74)
+  Coding rating: 1474.45 (Rank 67)
+  Input Price per Million: $0.78
+  Output Price per Million: $3.9
+  Context Length: 262144
+  URL: https://qwen.ai/blog?id=241398b9cd6353de490b0f82806c7848c5d2777d&from=research.latest-advancements-list
+  License: Proprietary
+--------------------------------------------------
+Model: qwen3-max-preview
+  Text rating: 1434.83 (Rank 62)
+  Coding rating: 1481.6 (Rank 60)
+  Input Price per Million: $0.78
+  Output Price per Million: $3.9
+  Context Length: 262144
+  URL: https://www.alibabacloud.com/help/en/model-studio/models
+  License: Proprietary
+--------------------------------------------------
+Model: qwen3-next-80b-a3b-instruct
+  Text rating: 1401.73 (Rank 108)
+  Coding rating: 1445.77 (Rank 108)
+  Input Price per Million: $0.09
+  Output Price per Million: $1.1
+  Context Length: 262144
+  URL: https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct
+  License: Apache 2.0
+--------------------------------------------------
+Model: qwen3-next-80b-a3b-thinking
+  Text rating: 1369.45 (Rank 147)
+  Coding rating: 1420.99 (Rank 141)
+  Input Price per Million: $0.0975
+  Output Price per Million: $0.78
+  Context Length: 262144
+  URL: https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking
+  License: Apache 2.0
+--------------------------------------------------
+Model: qwen3-vl-235b-a22b-instruct
+  Text rating: 1415.38 (Rank 92)
+  Coding rating: 1465.31 (Rank 80)
+  Input Price per Million: $0.2
+  Output Price per Million: $0.88
+  Context Length: 262144
+  URL: https://qwen.ai/blog?id=99f0335c4ad9ff6153e517418d48535ab6d8afef&from=research.latest-advancements-list
+  License: Apache 2.0
+--------------------------------------------------
+Model: qwen3-vl-235b-a22b-thinking
+  Text rating: 1395.71 (Rank 117)
+  Coding rating: 1455.12 (Rank 99)
+  Input Price per Million: $0.26
+  Output Price per Million: $2.6
+  Context Length: 131072
+  URL: https://qwen.ai/blog?id=99f0335c4ad9ff6153e517418d48535ab6d8afef&from=research.latest-advancements-list
+  License: Apache 2.0
+--------------------------------------------------
+Model: qwen3.5-122b-a10b
+  Text rating: 1417.56 (Rank 85)
+  Coding rating: 1455.52 (Rank 98)
+  Input Price per Million: $0.26
+  Output Price per Million: $2.08
+  Context Length: 262144
+  URL: https://huggingface.co/Qwen/Qwen3.5-122B-A10B
+  License: Apache 2.0
+--------------------------------------------------
+Model: qwen3.5-27b
+  Text rating: 1408.63 (Rank 103)
+  Coding rating: 1445.9 (Rank 107)
+  Input Price per Million: $0.195
+  Output Price per Million: $1.56
+  Context Length: 262144
+  URL: https://huggingface.co/Qwen/Qwen3.5-27B
+  License: Apache 2.0
+--------------------------------------------------
+Model: qwen3.5-35b-a3b
+  Text rating: 1397.12 (Rank 114)
+  Coding rating: 1436.46 (Rank 120)
+  Input Price per Million: $0.139
+  Output Price per Million: $1
+  Context Length: 262144
+  URL: https://huggingface.co/Qwen/Qwen3.5-35B-A3B
+  License: Apache 2.0
+--------------------------------------------------
+Model: qwen3.5-397b-a17b
+  Text rating: 1444.69 (Rank 50)
+  Coding rating: 1491.58 (Rank 51)
+  Input Price per Million: $0.39
+  Output Price per Million: $2.34
+  Context Length: 262144
+  URL: https://huggingface.co/Qwen/Qwen3.5-397B-A17B
+  License: Apache 2.0
+--------------------------------------------------
+Model: qwen3.5-flash
+  Text rating: 1396.19 (Rank 116)
+  Coding rating: 1430.22 (Rank 133)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://modelstudio.console.alibabacloud.com/ap-southeast-1/?tab=doc#/doc/?type=model&url=2840914_2&modelId=group-qwen3.5-flash
+  License: Proprietary
+--------------------------------------------------
+Model: qwen3.5-max-preview
+  Text rating: 1464.15 (Rank 27)
+  Coding rating: 1510.92 (Rank 27)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://qwen.ai/blog?id=qwen3.5-max-preview
+  License: Proprietary
+--------------------------------------------------
+Model: qwen3.6-max-preview
+  Text rating: 1457.13 (Rank 33)
+  Coding rating: 1501.25 (Rank 37)
+  Input Price per Million: $1.04
+  Output Price per Million: $6.24
+  Context Length: 262144
+  URL: https://qwen.ai/blog?id=qwen3.6-max-preview
+  License: Proprietary
+--------------------------------------------------
+Model: qwen3.6-plus
+  Text rating: 1444.05 (Rank 52)
+  Coding rating: 1492.77 (Rank 50)
+  Input Price per Million: $0.325
+  Output Price per Million: $1.95
+  Context Length: 1000000
+  URL: https://qwen.ai/blog?id=qwen3.6
+  License: Proprietary
+--------------------------------------------------
+Model: qwen3.7-max-preview
+  Text rating: 1475.21 (Rank 14)
+  Coding rating: 1524.61 (Rank 9)
+  Input Price per Million: $2.5
+  Output Price per Million: $7.5
+  Context Length: 1000000
+  URL: https://chat.qwen.ai/?models=Qwen3.7-Max-Preview
+  License: Proprietary
+--------------------------------------------------
+Model: qwq-32b
+  Text rating: 1335.99 (Rank 185)
+  Coding rating: 1384.28 (Rank 176)
+  Input Price per Million: $0.5
+  Output Price per Million: $1
+  Context Length: 16384
+  URL: https://huggingface.co/Qwen/QwQ-32B
+  License: Apache 2.0
+--------------------------------------------------
+Model: qwq-32b-preview
+  Text rating: 1155.28 (Rank 315)
+  Coding rating: 1172.6 (Rank 321)
+  Input Price per Million: $0.5
+  Output Price per Million: $1
+  Context Length: 16384
+  URL: https://huggingface.co/Qwen/QwQ-32B-Preview
+  License: Apache 2.0
+--------------------------------------------------
+
+=========================================
+Organization: DeepSeek
+=========================================
+Model: deepseek-coder-v2
+  Text rating: 1263.81 (Rank 258)
+  Coding rating: 1341.46 (Rank 225)
+  Input Price per Million: $0.14
+  Output Price per Million: $0.28
+  Context Length: 128000
+  URL: https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Instruct
+  License: DeepSeek License
+--------------------------------------------------
+Model: deepseek-llm-67b-chat
+  Text rating: 1183.29 (Rank 298)
+  Coding rating: 1215.78 (Rank 301)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://huggingface.co/deepseek-ai/deepseek-llm-67b-chat
+  License: DeepSeek License
+--------------------------------------------------
+Model: deepseek-r1
+  Text rating: 1397.82 (Rank 113)
+  Coding rating: 1444.09 (Rank 111)
+  Input Price per Million: $0.7
+  Output Price per Million: $2.5
+  Context Length: 163840
+  URL: https://api-docs.deepseek.com/news/news250120
+  License: MIT
+--------------------------------------------------
+Model: deepseek-r1-0528
+  Text rating: 1422.26 (Rank 79)
+  Coding rating: 1464.29 (Rank 83)
+  Input Price per Million: $0.5
+  Output Price per Million: $2.15
+  Context Length: 163840
+  URL: https://api-docs.deepseek.com/news/news250528
+  License: MIT
+--------------------------------------------------
+Model: deepseek-v2.5
+  Text rating: 1306.77 (Rank 224)
+  Coding rating: 1367.87 (Rank 193)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://huggingface.co/deepseek-ai/DeepSeek-V2.5
+  License: DeepSeek
+--------------------------------------------------
+Model: deepseek-v2.5-1210
+  Text rating: 1323.19 (Rank 200)
+  Coding rating: 1374.14 (Rank 184)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://huggingface.co/deepseek-ai/DeepSeek-V2.5-1210
+  License: DeepSeek
+--------------------------------------------------
+Model: deepseek-v3
+  Text rating: 1358.27 (Rank 156)
+  Coding rating: 1387.19 (Rank 172)
+  Input Price per Million: $1.14
+  Output Price per Million: $4.56
+  Context Length: None
+  URL: https://huggingface.co/deepseek-ai/DeepSeek-V3
+  License: DeepSeek
+--------------------------------------------------
+Model: deepseek-v3-0324
+  Text rating: 1395.18 (Rank 118)
+  Coding rating: 1428.06 (Rank 137)
+  Input Price per Million: $3
+  Output Price per Million: $4.5
+  Context Length: 32768
+  URL: https://api-docs.deepseek.com/news/news250325
+  License: MIT
+--------------------------------------------------
+Model: deepseek-v3.1
+  Text rating: 1417.72 (Rank 84)
+  Coding rating: 1446.7 (Rank 106)
+  Input Price per Million: $1.23
+  Output Price per Million: $4.94
+  Context Length: None
+  URL: https://api-docs.deepseek.com/news/news250821
+  License: MIT
+--------------------------------------------------
+Model: deepseek-v3.1-terminus
+  Text rating: 1415.97 (Rank 90)
+  Coding rating: 1438.58 (Rank 117)
+  Input Price per Million: $0.27
+  Output Price per Million: $0.95
+  Context Length: 163840
+  URL: https://api-docs.deepseek.com/news/news250922
+  License: MIT
+--------------------------------------------------
+Model: deepseek-v3.1-terminus-thinking
+  Text rating: 1417.37 (Rank 87)
+  Coding rating: 1463.03 (Rank 87)
+  Input Price per Million: $0.27
+  Output Price per Million: $0.95
+  Context Length: 163840
+  URL: https://api-docs.deepseek.com/news/news250922
+  License: MIT
+--------------------------------------------------
+Model: deepseek-v3.1-thinking
+  Text rating: 1416.88 (Rank 89)
+  Coding rating: 1456.53 (Rank 96)
+  Input Price per Million: $1.23
+  Output Price per Million: $4.94
+  Context Length: None
+  URL: https://api-docs.deepseek.com/news/news250821
+  License: MIT
+--------------------------------------------------
+Model: deepseek-v3.2
+  Text rating: 1423.91 (Rank 76)
+  Coding rating: 1467.53 (Rank 76)
+  Input Price per Million: $0.252
+  Output Price per Million: $0.378
+  Context Length: 131072
+  URL: https://api-docs.deepseek.com/news/news250929
+  License: MIT
+--------------------------------------------------
+Model: deepseek-v3.2-exp
+  Text rating: 1422.93 (Rank 78)
+  Coding rating: 1465.19 (Rank 82)
+  Input Price per Million: $0.27
+  Output Price per Million: $0.41
+  Context Length: 163840
+  URL: https://api-docs.deepseek.com/news/news250929
+  License: MIT
+--------------------------------------------------
+Model: deepseek-v3.2-exp-thinking
+  Text rating: 1424.66 (Rank 73)
+  Coding rating: 1474.24 (Rank 68)
+  Input Price per Million: $0.27
+  Output Price per Million: $0.41
+  Context Length: 163840
+  URL: https://api-docs.deepseek.com/news/news250929
+  License: MIT
+--------------------------------------------------
+Model: deepseek-v3.2-thinking
+  Text rating: 1422.23 (Rank 80)
+  Coding rating: 1475.8 (Rank 65)
+  Input Price per Million: $0.252
+  Output Price per Million: $0.378
+  Context Length: 131072
+  URL: https://api-docs.deepseek.com/news/news250929
+  License: MIT
+--------------------------------------------------
+Model: deepseek-v4-flash
+  Text rating: 1433.35 (Rank 64)
+  Coding rating: 1480.68 (Rank 61)
+  Input Price per Million: $0.1
+  Output Price per Million: $0.2
+  Context Length: 1048576
+  URL: https://api-docs.deepseek.com/news/news260424
+  License: MIT
+--------------------------------------------------
+Model: deepseek-v4-flash-thinking
+  Text rating: 1439.61 (Rank 55)
+  Coding rating: 1481.77 (Rank 59)
+  Input Price per Million: $0.1
+  Output Price per Million: $0.2
+  Context Length: 1048576
+  URL: https://api-docs.deepseek.com/news/news260424
+  License: MIT
+--------------------------------------------------
+Model: deepseek-v4-pro
+  Text rating: 1458.66 (Rank 32)
+  Coding rating: 1503.57 (Rank 35)
+  Input Price per Million: $0.435
+  Output Price per Million: $0.87
+  Context Length: 1048576
+  URL: https://api-docs.deepseek.com/news/news260424
+  License: MIT
+--------------------------------------------------
+Model: deepseek-v4-pro-thinking
+  Text rating: 1461.41 (Rank 30)
+  Coding rating: 1499.46 (Rank 41)
+  Input Price per Million: $0.435
+  Output Price per Million: $0.87
+  Context Length: 1048576
+  URL: https://api-docs.deepseek.com/news/news260424
+  License: MIT
+--------------------------------------------------
+
+=========================================
+Organization: Zhipu AI
+=========================================
+Model: chatglm-6b
+  Text rating: 994.375 (Rank 356)
+  Coding rating: 1033.22 (Rank 349)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://huggingface.co/THUDM/chatglm-6b
+  License: Non-commercial
+--------------------------------------------------
+Model: chatglm2-6b
+  Text rating: 1023.03 (Rank 354)
+  Coding rating: 1028.29 (Rank 350)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://huggingface.co/THUDM/chatglm2-6b
+  License: Apache-2.0
+--------------------------------------------------
+Model: chatglm3-6b
+  Text rating: 1054.87 (Rank 352)
+  Coding rating: 1087.9 (Rank 344)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://huggingface.co/THUDM/chatglm3-6b
+  License: Apache-2.0
+--------------------------------------------------
+
+=========================================
+Organization: Moonshot
+=========================================
+Model: kimi-k2-0711-preview
+  Text rating: 1417.19 (Rank 88)
+  Coding rating: 1459.42 (Rank 90)
+  Input Price per Million: $0.6
+  Output Price per Million: $2.5
+  Context Length: 131072
+  URL: https://moonshotai.github.io/Kimi-K2/
+  License: Modified MIT
+--------------------------------------------------
+Model: kimi-k2-0905-preview
+  Text rating: 1417.8 (Rank 83)
+  Coding rating: 1467.18 (Rank 77)
+  Input Price per Million: $0.6
+  Output Price per Million: $2.5
+  Context Length: 262144
+  URL: https://huggingface.co/moonshotai/Kimi-K2-Instruct-0905
+  License: Modified MIT
+--------------------------------------------------
+Model: kimi-k2-thinking-turbo
+  Text rating: 1430.19 (Rank 68)
+  Coding rating: 1487.03 (Rank 55)
+  Input Price per Million: $1.15
+  Output Price per Million: $8
+  Context Length: 262144
+  URL: https://huggingface.co/moonshotai/Kimi-K2-Thinking
+  License: Modified MIT
+--------------------------------------------------
+Model: kimi-k2.5-instant
+  Text rating: 1431.78 (Rank 65)
+  Coding rating: 1505.15 (Rank 33)
+  Input Price per Million: $0.4
+  Output Price per Million: $1.9
+  Context Length: 262144
+  URL: https://www.kimi.com/blog/kimi-k2-5.html
+  License: Modified MIT
+--------------------------------------------------
+Model: kimi-k2.5-thinking
+  Text rating: 1449.2 (Rank 43)
+  Coding rating: 1505.81 (Rank 32)
+  Input Price per Million: $0.6
+  Output Price per Million: $3
+  Context Length: None
+  URL: https://www.kimi.com/blog/kimi-k2-5.html
+  License: Modified MIT
+--------------------------------------------------
+Model: kimi-k2.6
+  Text rating: 1462.24 (Rank 29)
+  Coding rating: 1520.58 (Rank 12)
+  Input Price per Million: $0.95
+  Output Price per Million: $4
+  Context Length: 262144
+  URL: https://www.kimi.com/blog/kimi-k2-6
+  License: Modified MIT
+--------------------------------------------------
+
+=========================================
+Organization: Baidu
+=========================================
+Model: ernie-5.0-0110
+  Text rating: 1449.69 (Rank 42)
+  Coding rating: 1496.06 (Rank 46)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://ernie.baidu.com/blog/posts/ernie-5.0-0110-release-on-lmarena/
+  License: Proprietary
+--------------------------------------------------
+Model: ernie-5.0-preview-1022
+  Text rating: 1419.3 (Rank 82)
+  Coding rating: 1432.65 (Rank 128)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://ernie.baidu.com/blog/posts/ernie-5.0-preview-1022-release-on-lmarena/
+  License: Proprietary
+--------------------------------------------------
+Model: ernie-5.0-preview-1203
+  Text rating: 1449.18 (Rank 44)
+  Coding rating: 1471.65 (Rank 72)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://ernie.baidu.com/blog/posts/ernie-5.0-preview-1203-release-on-lmarena/
+  License: Proprietary
+--------------------------------------------------
+Model: ernie-5.1
+  Text rating: 1473.22 (Rank 18)
+  Coding rating: 1517.38 (Rank 17)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://ernie.baidu.com/blog/posts/ernie-5.1-0508-release/
+  License: Proprietary
+--------------------------------------------------
+
+=========================================
+Organization: MiniMax
+=========================================
+Model: minimax-m1
+  Text rating: 1363.58 (Rank 151)
+  Coding rating: 1415.76 (Rank 146)
+  Input Price per Million: $0.4
+  Output Price per Million: $2.2
+  Context Length: 1000000
+  URL: https://www.minimax.io/news/minimaxm1
+  License: Apache 2.0
+--------------------------------------------------
+Model: minimax-m2
+  Text rating: 1346.13 (Rank 174)
+  Coding rating: 1384 (Rank 177)
+  Input Price per Million: $0.255
+  Output Price per Million: $1
+  Context Length: 204800
+  URL: https://www.minimax.io/news/minimax-m2
+  License: Apache 2.0
+--------------------------------------------------
+Model: minimax-m2.1-preview
+  Text rating: 1384.75 (Rank 133)
+  Coding rating: 1439.48 (Rank 116)
+  Input Price per Million: $0.29
+  Output Price per Million: $0.95
+  Context Length: 204800
+  URL: https://www.minimax.io/news/minimax-m21
+  License: MIT
+--------------------------------------------------
+Model: minimax-m2.5
+  Text rating: 1393.62 (Rank 121)
+  Coding rating: 1448.22 (Rank 104)
+  Input Price per Million: $0.15
+  Output Price per Million: $1.15
+  Context Length: 204800
+  URL: https://www.minimax.io/news/minimax-m25
+  License: Modified MIT
+--------------------------------------------------
+Model: minimax-m2.7
+  Text rating: 1408.88 (Rank 102)
+  Coding rating: 1468.99 (Rank 73)
+  Input Price per Million: $0.279
+  Output Price per Million: $1.2
+  Context Length: 204800
+  URL: https://www.minimax.io/news/minimax-m27-en
+  License: Modified MIT
+--------------------------------------------------
+
+=========================================
+Organization: Tencent
+=========================================
+Model: hunyuan-hy3-preview
+  Text rating: 1417.43 (Rank 86)
+  Coding rating: 1466.56 (Rank 79)
+  Input Price per Million: $0.29
+  Output Price per Million: $1.17
+  Context Length: 262144
+  URL: https://huggingface.co/tencent/Hy3-preview
+  License: tencent-hunyuan-community
+--------------------------------------------------
+Model: hunyuan-large-2025-02-10
+  Text rating: 1325.84 (Rank 198)
+  Coding rating: 1366.32 (Rank 196)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://cloud.tencent.com/document/product/1729/104753
+  License: Proprietary
+--------------------------------------------------
+Model: hunyuan-large-vision
+  Text rating: 1293.96 (Rank 234)
+  Coding rating: 1355.51 (Rank 209)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://cloud.tencent.com/document/product/1729/104753#d6cb04da-053d-4bed-b187-191514feb972
+  License: Proprietary
+--------------------------------------------------
+Model: hunyuan-standard-2025-02-10
+  Text rating: 1310.82 (Rank 221)
+  Coding rating: 1331.35 (Rank 231)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://cloud.tencent.com/document/product/1729/104753
+  License: Proprietary
+--------------------------------------------------
+Model: hunyuan-standard-256k
+  Text rating: 1233 (Rank 273)
+  Coding rating: 1299.91 (Rank 254)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://cloud.tencent.com/document/product/1729/104753
+  License: Proprietary
+--------------------------------------------------
+Model: hunyuan-t1-20250711
+  Text rating: 1387.42 (Rank 128)
+  Coding rating: 1399.74 (Rank 158)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://cloud.tencent.com/document/product/1729/104753
+  License: Proprietary
+--------------------------------------------------
+Model: hunyuan-turbo-0110
+  Text rating: 1340.4 (Rank 181)
+  Coding rating: 1371.55 (Rank 187)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://cloud.tencent.com/document/product/1729/104753
+  License: Proprietary
+--------------------------------------------------
+Model: hunyuan-turbos-20250226
+  Text rating: 1348.59 (Rank 166)
+  Coding rating: 1399.27 (Rank 159)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://cloud.tencent.com/document/product/1729/104753
+  License: Proprietary
+--------------------------------------------------
+Model: hunyuan-turbos-20250416
+  Text rating: 1382.25 (Rank 136)
+  Coding rating: 1393.83 (Rank 164)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://cloud.tencent.com/document/product/1729/104753
+  License: Proprietary
+--------------------------------------------------
+Model: hunyuan-vision-1.5-thinking
+  Text rating: 1396.4 (Rank 115)
+  Coding rating: 1438.55 (Rank 118)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://github.com/Tencent-Hunyuan/HunyuanVision
+  License: Proprietary
+--------------------------------------------------
+
+=========================================
+Organization: ByteDance
+=========================================
+Model: dola-seed-2.0-pro
+  Text rating: 1456.14 (Rank 35)
+  Coding rating: 1510.82 (Rank 28)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://www.byteplus.com/en/blog/dola-seed-2-0-pro
+  License: Proprietary
+--------------------------------------------------
+
+=========================================
+Organization: Stepfun
+=========================================
+Model: step-1o-turbo-202506
+  Text rating: 1320.22 (Rank 207)
+  Coding rating: 1353.06 (Rank 211)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://platform.stepfun.com/docs/llm/vision
+  License: Proprietary
+--------------------------------------------------
+Model: step-2-16k-exp-202412
+  Text rating: 1333.84 (Rank 190)
+  Coding rating: 1371.08 (Rank 188)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://platform.stepfun.com/docs/llm/text
+  License: Proprietary
+--------------------------------------------------
+Model: step-3
+  Text rating: 1348.2 (Rank 167)
+  Coding rating: 1407.48 (Rank 153)
+  Input Price per Million: $0.57
+  Output Price per Million: $1.42
+  Context Length: 65536
+  URL: https://stepfun.ai/research/en/step3
+  License: Apache 2.0
+--------------------------------------------------
+Model: step-3.5-flash
+  Text rating: 1394.92 (Rank 119)
+  Coding rating: 1448.83 (Rank 103)
+  Input Price per Million: $0.09
+  Output Price per Million: $0.3
+  Context Length: 262144
+  URL: https://huggingface.co/stepfun-ai/Step-3.5-Flash
+  License: Apache 2.0
+--------------------------------------------------
+
+=========================================
+Organization: Sensetime
+=========================================
+
+=========================================
+Organization: 01 AI
+=========================================
+Model: yi-1.5-34b-chat
+  Text rating: 1212.36 (Rank 285)
+  Coding rating: 1246.77 (Rank 289)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://huggingface.co/01-ai/Yi-1.5-34B-Chat
+  License: Apache-2.0
+--------------------------------------------------
+Model: yi-34b-chat
+  Text rating: 1182.79 (Rank 299)
+  Coding rating: 1203.78 (Rank 306)
+  Input Price per Million: $0.9
+  Output Price per Million: $0.9
+  Context Length: 4096
+  URL: https://huggingface.co/01-ai/Yi-34B-Chat
+  License: Yi License
+--------------------------------------------------
+Model: yi-lightning
+  Text rating: 1328.13 (Rank 193)
+  Coding rating: 1368.62 (Rank 191)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://platform.lingyiwanwu.com/docs#%E6%A8%A1%E5%9E%8B%E4%B8%8E%E8%AE%A1%E8%B4%B9
+  License: Proprietary
+--------------------------------------------------
+
+=========================================
+Organization: Tsinghua
+=========================================
+Model: chatglm-6b
+  Text rating: 994.375 (Rank 356)
+  Coding rating: 1033.22 (Rank 349)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://huggingface.co/THUDM/chatglm-6b
+  License: Non-commercial
+--------------------------------------------------
+Model: chatglm2-6b
+  Text rating: 1023.03 (Rank 354)
+  Coding rating: 1028.29 (Rank 350)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://huggingface.co/THUDM/chatglm2-6b
+  License: Apache-2.0
+--------------------------------------------------
+Model: chatglm3-6b
+  Text rating: 1054.87 (Rank 352)
+  Coding rating: 1087.9 (Rank 344)
+  Input Price per Million: $None
+  Output Price per Million: $None
+  Context Length: None
+  URL: https://huggingface.co/THUDM/chatglm3-6b
+  License: Apache-2.0
+--------------------------------------------------

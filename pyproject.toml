@@ -1,0 +1,12 @@
+[project]
+name = "token-inflation-memo"
+version = "0.1.0"
+description = "Enterprise Strategy Memo Research & Generation Workspace"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "markdown>=3.10.2",
+    "pypdf>=6.12.1",
+    "python-docx>=1.2.0",
+    "xhtml2pdf>=0.2.17",
+]

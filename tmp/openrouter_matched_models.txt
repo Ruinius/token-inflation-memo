@@ -1,0 +1,1005 @@
+ID: alibaba/tongyi-deepresearch-30b-a3b
+  Name: Tongyi DeepResearch 30B A3B
+  Pricing: Input=$0.0900/M, Output=$0.4500/M
+  Context: 131072
+--------------------------------------------------
+ID: anthropic/claude-3-haiku
+  Name: Anthropic: Claude 3 Haiku
+  Pricing: Input=$0.2500/M, Output=$1.2500/M
+  Context: 200000
+--------------------------------------------------
+ID: anthropic/claude-3.5-haiku
+  Name: Anthropic: Claude 3.5 Haiku
+  Pricing: Input=$0.8000/M, Output=$4.0000/M
+  Context: 200000
+--------------------------------------------------
+ID: anthropic/claude-haiku-4.5
+  Name: Anthropic: Claude Haiku 4.5
+  Pricing: Input=$1.0000/M, Output=$5.0000/M
+  Context: 200000
+--------------------------------------------------
+ID: anthropic/claude-opus-4
+  Name: Anthropic: Claude Opus 4
+  Pricing: Input=$15.0000/M, Output=$75.0000/M
+  Context: 200000
+--------------------------------------------------
+ID: anthropic/claude-opus-4.1
+  Name: Anthropic: Claude Opus 4.1
+  Pricing: Input=$15.0000/M, Output=$75.0000/M
+  Context: 200000
+--------------------------------------------------
+ID: anthropic/claude-opus-4.5
+  Name: Anthropic: Claude Opus 4.5
+  Pricing: Input=$5.0000/M, Output=$25.0000/M
+  Context: 200000
+--------------------------------------------------
+ID: anthropic/claude-opus-4.6
+  Name: Anthropic: Claude Opus 4.6
+  Pricing: Input=$5.0000/M, Output=$25.0000/M
+  Context: 1000000
+--------------------------------------------------
+ID: anthropic/claude-opus-4.6-fast
+  Name: Anthropic: Claude Opus 4.6 (Fast)
+  Pricing: Input=$30.0000/M, Output=$150.0000/M
+  Context: 1000000
+--------------------------------------------------
+ID: anthropic/claude-opus-4.7
+  Name: Anthropic: Claude Opus 4.7
+  Pricing: Input=$5.0000/M, Output=$25.0000/M
+  Context: 1000000
+--------------------------------------------------
+ID: anthropic/claude-opus-4.7-fast
+  Name: Anthropic: Claude Opus 4.7 (Fast)
+  Pricing: Input=$30.0000/M, Output=$150.0000/M
+  Context: 1000000
+--------------------------------------------------
+ID: anthropic/claude-sonnet-4
+  Name: Anthropic: Claude Sonnet 4
+  Pricing: Input=$3.0000/M, Output=$15.0000/M
+  Context: 1000000
+--------------------------------------------------
+ID: anthropic/claude-sonnet-4.5
+  Name: Anthropic: Claude Sonnet 4.5
+  Pricing: Input=$3.0000/M, Output=$15.0000/M
+  Context: 1000000
+--------------------------------------------------
+ID: anthropic/claude-sonnet-4.6
+  Name: Anthropic: Claude Sonnet 4.6
+  Pricing: Input=$3.0000/M, Output=$15.0000/M
+  Context: 1000000
+--------------------------------------------------
+ID: baidu/cobuddy:free
+  Name: Baidu Qianfan: CoBuddy (free)
+  Pricing: Input=$0.0000/M, Output=$0.0000/M
+  Context: 131072
+--------------------------------------------------
+ID: baidu/ernie-4.5-21b-a3b
+  Name: Baidu: ERNIE 4.5 21B A3B
+  Pricing: Input=$0.0700/M, Output=$0.2800/M
+  Context: 131072
+--------------------------------------------------
+ID: baidu/ernie-4.5-21b-a3b-thinking
+  Name: Baidu: ERNIE 4.5 21B A3B Thinking
+  Pricing: Input=$0.0700/M, Output=$0.2800/M
+  Context: 131072
+--------------------------------------------------
+ID: baidu/ernie-4.5-300b-a47b
+  Name: Baidu: ERNIE 4.5 300B A47B 
+  Pricing: Input=$0.2800/M, Output=$1.1000/M
+  Context: 131072
+--------------------------------------------------
+ID: baidu/ernie-4.5-vl-28b-a3b
+  Name: Baidu: ERNIE 4.5 VL 28B A3B
+  Pricing: Input=$0.1400/M, Output=$0.5600/M
+  Context: 131072
+--------------------------------------------------
+ID: baidu/ernie-4.5-vl-424b-a47b
+  Name: Baidu: ERNIE 4.5 VL 424B A47B 
+  Pricing: Input=$0.4200/M, Output=$1.2500/M
+  Context: 131072
+--------------------------------------------------
+ID: baidu/qianfan-ocr-fast
+  Name: Baidu: Qianfan-OCR-Fast
+  Pricing: Input=$0.6800/M, Output=$2.8100/M
+  Context: 65536
+--------------------------------------------------
+ID: bytedance-seed/seed-1.6
+  Name: ByteDance Seed: Seed 1.6
+  Pricing: Input=$0.2500/M, Output=$2.0000/M
+  Context: 262144
+--------------------------------------------------
+ID: bytedance-seed/seed-1.6-flash
+  Name: ByteDance Seed: Seed 1.6 Flash
+  Pricing: Input=$0.0750/M, Output=$0.3000/M
+  Context: 262144
+--------------------------------------------------
+ID: bytedance-seed/seed-2.0-lite
+  Name: ByteDance Seed: Seed-2.0-Lite
+  Pricing: Input=$0.2500/M, Output=$2.0000/M
+  Context: 262144
+--------------------------------------------------
+ID: bytedance-seed/seed-2.0-mini
+  Name: ByteDance Seed: Seed-2.0-Mini
+  Pricing: Input=$0.1000/M, Output=$0.4000/M
+  Context: 262144
+--------------------------------------------------
+ID: bytedance/ui-tars-1.5-7b
+  Name: ByteDance: UI-TARS 7B 
+  Pricing: Input=$0.1000/M, Output=$0.2000/M
+  Context: 128000
+--------------------------------------------------
+ID: deepseek/deepseek-chat
+  Name: DeepSeek: DeepSeek V3
+  Pricing: Input=$0.3200/M, Output=$0.8900/M
+  Context: 163840
+--------------------------------------------------
+ID: deepseek/deepseek-chat-v3-0324
+  Name: DeepSeek: DeepSeek V3 0324
+  Pricing: Input=$0.2000/M, Output=$0.7700/M
+  Context: 163840
+--------------------------------------------------
+ID: deepseek/deepseek-chat-v3.1
+  Name: DeepSeek: DeepSeek V3.1
+  Pricing: Input=$0.2100/M, Output=$0.7900/M
+  Context: 163840
+--------------------------------------------------
+ID: deepseek/deepseek-r1
+  Name: DeepSeek: R1
+  Pricing: Input=$0.7000/M, Output=$2.5000/M
+  Context: 163840
+--------------------------------------------------
+ID: deepseek/deepseek-r1-0528
+  Name: DeepSeek: R1 0528
+  Pricing: Input=$0.5000/M, Output=$2.1500/M
+  Context: 163840
+--------------------------------------------------
+ID: deepseek/deepseek-r1-distill-llama-70b
+  Name: DeepSeek: R1 Distill Llama 70B
+  Pricing: Input=$0.7000/M, Output=$0.8000/M
+  Context: 131072
+--------------------------------------------------
+ID: deepseek/deepseek-r1-distill-qwen-32b
+  Name: DeepSeek: R1 Distill Qwen 32B
+  Pricing: Input=$0.2900/M, Output=$0.2900/M
+  Context: 128000
+--------------------------------------------------
+ID: deepseek/deepseek-v3.1-terminus
+  Name: DeepSeek: DeepSeek V3.1 Terminus
+  Pricing: Input=$0.2700/M, Output=$0.9500/M
+  Context: 163840
+--------------------------------------------------
+ID: deepseek/deepseek-v3.2
+  Name: DeepSeek: DeepSeek V3.2
+  Pricing: Input=$0.2520/M, Output=$0.3780/M
+  Context: 131072
+--------------------------------------------------
+ID: deepseek/deepseek-v3.2-exp
+  Name: DeepSeek: DeepSeek V3.2 Exp
+  Pricing: Input=$0.2700/M, Output=$0.4100/M
+  Context: 163840
+--------------------------------------------------
+ID: deepseek/deepseek-v3.2-speciale
+  Name: DeepSeek: DeepSeek V3.2 Speciale
+  Pricing: Input=$0.2870/M, Output=$0.4310/M
+  Context: 163840
+--------------------------------------------------
+ID: deepseek/deepseek-v4-flash
+  Name: DeepSeek: DeepSeek V4 Flash
+  Pricing: Input=$0.1000/M, Output=$0.2000/M
+  Context: 1048576
+--------------------------------------------------
+ID: deepseek/deepseek-v4-flash:free
+  Name: DeepSeek: DeepSeek V4 Flash (free)
+  Pricing: Input=$0.0000/M, Output=$0.0000/M
+  Context: 1048576
+--------------------------------------------------
+ID: deepseek/deepseek-v4-pro
+  Name: DeepSeek: DeepSeek V4 Pro
+  Pricing: Input=$0.4350/M, Output=$0.8700/M
+  Context: 1048576
+--------------------------------------------------
+ID: google/gemini-2.0-flash-001
+  Name: Google: Gemini 2.0 Flash
+  Pricing: Input=$0.1000/M, Output=$0.4000/M
+  Context: 1000000
+--------------------------------------------------
+ID: google/gemini-2.0-flash-lite-001
+  Name: Google: Gemini 2.0 Flash Lite
+  Pricing: Input=$0.0750/M, Output=$0.3000/M
+  Context: 1048576
+--------------------------------------------------
+ID: google/gemini-2.5-flash
+  Name: Google: Gemini 2.5 Flash
+  Pricing: Input=$0.3000/M, Output=$2.5000/M
+  Context: 1048576
+--------------------------------------------------
+ID: google/gemini-2.5-flash-image
+  Name: Google: Nano Banana (Gemini 2.5 Flash Image)
+  Pricing: Input=$0.3000/M, Output=$2.5000/M
+  Context: 32768
+--------------------------------------------------
+ID: google/gemini-2.5-flash-lite
+  Name: Google: Gemini 2.5 Flash Lite
+  Pricing: Input=$0.1000/M, Output=$0.4000/M
+  Context: 1048576
+--------------------------------------------------
+ID: google/gemini-2.5-flash-lite-preview-09-2025
+  Name: Google: Gemini 2.5 Flash Lite Preview 09-2025
+  Pricing: Input=$0.1000/M, Output=$0.4000/M
+  Context: 1048576
+--------------------------------------------------
+ID: google/gemini-2.5-pro
+  Name: Google: Gemini 2.5 Pro
+  Pricing: Input=$1.2500/M, Output=$10.0000/M
+  Context: 1048576
+--------------------------------------------------
+ID: google/gemini-2.5-pro-preview
+  Name: Google: Gemini 2.5 Pro Preview 06-05
+  Pricing: Input=$1.2500/M, Output=$10.0000/M
+  Context: 1048576
+--------------------------------------------------
+ID: google/gemini-2.5-pro-preview-05-06
+  Name: Google: Gemini 2.5 Pro Preview 05-06
+  Pricing: Input=$1.2500/M, Output=$10.0000/M
+  Context: 1048576
+--------------------------------------------------
+ID: google/gemini-3-flash-preview
+  Name: Google: Gemini 3 Flash Preview
+  Pricing: Input=$0.5000/M, Output=$3.0000/M
+  Context: 1048576
+--------------------------------------------------
+ID: google/gemini-3-pro-image-preview
+  Name: Google: Nano Banana Pro (Gemini 3 Pro Image Preview)
+  Pricing: Input=$2.0000/M, Output=$12.0000/M
+  Context: 65536
+--------------------------------------------------
+ID: google/gemini-3.1-flash-image-preview
+  Name: Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)
+  Pricing: Input=$0.5000/M, Output=$3.0000/M
+  Context: 131072
+--------------------------------------------------
+ID: google/gemini-3.1-flash-lite
+  Name: Google: Gemini 3.1 Flash Lite
+  Pricing: Input=$0.2500/M, Output=$1.5000/M
+  Context: 1048576
+--------------------------------------------------
+ID: google/gemini-3.1-flash-lite-preview
+  Name: Google: Gemini 3.1 Flash Lite Preview
+  Pricing: Input=$0.2500/M, Output=$1.5000/M
+  Context: 1048576
+--------------------------------------------------
+ID: google/gemini-3.1-pro-preview
+  Name: Google: Gemini 3.1 Pro Preview
+  Pricing: Input=$2.0000/M, Output=$12.0000/M
+  Context: 1048576
+--------------------------------------------------
+ID: google/gemini-3.1-pro-preview-customtools
+  Name: Google: Gemini 3.1 Pro Preview Custom Tools
+  Pricing: Input=$2.0000/M, Output=$12.0000/M
+  Context: 1048756
+--------------------------------------------------
+ID: google/gemini-3.5-flash
+  Name: Google: Gemini 3.5 Flash
+  Pricing: Input=$1.5000/M, Output=$9.0000/M
+  Context: 1048576
+--------------------------------------------------
+ID: google/gemma-2-27b-it
+  Name: Google: Gemma 2 27B
+  Pricing: Input=$0.6500/M, Output=$0.6500/M
+  Context: 8192
+--------------------------------------------------
+ID: google/gemma-3-12b-it
+  Name: Google: Gemma 3 12B
+  Pricing: Input=$0.0400/M, Output=$0.1300/M
+  Context: 131072
+--------------------------------------------------
+ID: google/gemma-3-27b-it
+  Name: Google: Gemma 3 27B
+  Pricing: Input=$0.0800/M, Output=$0.1600/M
+  Context: 131072
+--------------------------------------------------
+ID: google/gemma-3-4b-it
+  Name: Google: Gemma 3 4B
+  Pricing: Input=$0.0400/M, Output=$0.0800/M
+  Context: 131072
+--------------------------------------------------
+ID: google/gemma-3n-e4b-it
+  Name: Google: Gemma 3n 4B
+  Pricing: Input=$0.0600/M, Output=$0.1200/M
+  Context: 32768
+--------------------------------------------------
+ID: google/gemma-4-26b-a4b-it
+  Name: Google: Gemma 4 26B A4B 
+  Pricing: Input=$0.0600/M, Output=$0.3300/M
+  Context: 262144
+--------------------------------------------------
+ID: google/gemma-4-26b-a4b-it:free
+  Name: Google: Gemma 4 26B A4B  (free)
+  Pricing: Input=$0.0000/M, Output=$0.0000/M
+  Context: 262144
+--------------------------------------------------
+ID: google/gemma-4-31b-it
+  Name: Google: Gemma 4 31B
+  Pricing: Input=$0.1200/M, Output=$0.3700/M
+  Context: 262144
+--------------------------------------------------
+ID: google/gemma-4-31b-it:free
+  Name: Google: Gemma 4 31B (free)
+  Pricing: Input=$0.0000/M, Output=$0.0000/M
+  Context: 262144
+--------------------------------------------------
+ID: google/lyria-3-clip-preview
+  Name: Google: Lyria 3 Clip Preview
+  Pricing: Input=$0.0000/M, Output=$0.0000/M
+  Context: 1048576
+--------------------------------------------------
+ID: google/lyria-3-pro-preview
+  Name: Google: Lyria 3 Pro Preview
+  Pricing: Input=$0.0000/M, Output=$0.0000/M
+  Context: 1048576
+--------------------------------------------------
+ID: minimax/minimax-01
+  Name: MiniMax: MiniMax-01
+  Pricing: Input=$0.2000/M, Output=$1.1000/M
+  Context: 1000192
+--------------------------------------------------
+ID: minimax/minimax-m1
+  Name: MiniMax: MiniMax M1
+  Pricing: Input=$0.4000/M, Output=$2.2000/M
+  Context: 1000000
+--------------------------------------------------
+ID: minimax/minimax-m2
+  Name: MiniMax: MiniMax M2
+  Pricing: Input=$0.2550/M, Output=$1.0000/M
+  Context: 204800
+--------------------------------------------------
+ID: minimax/minimax-m2-her
+  Name: MiniMax: MiniMax M2-her
+  Pricing: Input=$0.3000/M, Output=$1.2000/M
+  Context: 65536
+--------------------------------------------------
+ID: minimax/minimax-m2.1
+  Name: MiniMax: MiniMax M2.1
+  Pricing: Input=$0.2900/M, Output=$0.9500/M
+  Context: 204800
+--------------------------------------------------
+ID: minimax/minimax-m2.5
+  Name: MiniMax: MiniMax M2.5
+  Pricing: Input=$0.1500/M, Output=$1.1500/M
+  Context: 204800
+--------------------------------------------------
+ID: minimax/minimax-m2.5:free
+  Name: MiniMax: MiniMax M2.5 (free)
+  Pricing: Input=$0.0000/M, Output=$0.0000/M
+  Context: 204800
+--------------------------------------------------
+ID: minimax/minimax-m2.7
+  Name: MiniMax: MiniMax M2.7
+  Pricing: Input=$0.2790/M, Output=$1.2000/M
+  Context: 204800
+--------------------------------------------------
+ID: mistralai/mistral-small-24b-instruct-2501
+  Name: Mistral: Mistral Small 3
+  Pricing: Input=$0.0500/M, Output=$0.0800/M
+  Context: 32768
+--------------------------------------------------
+ID: nex-agi/deepseek-v3.1-nex-n1
+  Name: Nex AGI: DeepSeek V3.1 Nex N1
+  Pricing: Input=$0.1350/M, Output=$0.5000/M
+  Context: 131072
+--------------------------------------------------
+ID: openai/gpt-3.5-turbo
+  Name: OpenAI: GPT-3.5 Turbo
+  Pricing: Input=$0.5000/M, Output=$1.5000/M
+  Context: 16385
+--------------------------------------------------
+ID: openai/gpt-3.5-turbo-0613
+  Name: OpenAI: GPT-3.5 Turbo (older v0613)
+  Pricing: Input=$1.0000/M, Output=$2.0000/M
+  Context: 4095
+--------------------------------------------------
+ID: openai/gpt-3.5-turbo-16k
+  Name: OpenAI: GPT-3.5 Turbo 16k
+  Pricing: Input=$3.0000/M, Output=$4.0000/M
+  Context: 16385
+--------------------------------------------------
+ID: openai/gpt-3.5-turbo-instruct
+  Name: OpenAI: GPT-3.5 Turbo Instruct
+  Pricing: Input=$1.5000/M, Output=$2.0000/M
+  Context: 4095
+--------------------------------------------------
+ID: openai/gpt-4
+  Name: OpenAI: GPT-4
+  Pricing: Input=$30.0000/M, Output=$60.0000/M
+  Context: 8191
+--------------------------------------------------
+ID: openai/gpt-4-0314
+  Name: OpenAI: GPT-4 (older v0314)
+  Pricing: Input=$30.0000/M, Output=$60.0000/M
+  Context: 8191
+--------------------------------------------------
+ID: openai/gpt-4-1106-preview
+  Name: OpenAI: GPT-4 Turbo (older v1106)
+  Pricing: Input=$10.0000/M, Output=$30.0000/M
+  Context: 128000
+--------------------------------------------------
+ID: openai/gpt-4-turbo
+  Name: OpenAI: GPT-4 Turbo
+  Pricing: Input=$10.0000/M, Output=$30.0000/M
+  Context: 128000
+--------------------------------------------------
+ID: openai/gpt-4-turbo-preview
+  Name: OpenAI: GPT-4 Turbo Preview
+  Pricing: Input=$10.0000/M, Output=$30.0000/M
+  Context: 128000
+--------------------------------------------------
+ID: openai/gpt-4.1
+  Name: OpenAI: GPT-4.1
+  Pricing: Input=$2.0000/M, Output=$8.0000/M
+  Context: 1047576
+--------------------------------------------------
+ID: openai/gpt-4.1-mini
+  Name: OpenAI: GPT-4.1 Mini
+  Pricing: Input=$0.4000/M, Output=$1.6000/M
+  Context: 1047576
+--------------------------------------------------
+ID: openai/gpt-4.1-nano
+  Name: OpenAI: GPT-4.1 Nano
+  Pricing: Input=$0.1000/M, Output=$0.4000/M
+  Context: 1047576
+--------------------------------------------------
+ID: openai/gpt-4o
+  Name: OpenAI: GPT-4o
+  Pricing: Input=$2.5000/M, Output=$10.0000/M
+  Context: 128000
+--------------------------------------------------
+ID: openai/gpt-4o-2024-05-13
+  Name: OpenAI: GPT-4o (2024-05-13)
+  Pricing: Input=$5.0000/M, Output=$15.0000/M
+  Context: 128000
+--------------------------------------------------
+ID: openai/gpt-4o-2024-08-06
+  Name: OpenAI: GPT-4o (2024-08-06)
+  Pricing: Input=$2.5000/M, Output=$10.0000/M
+  Context: 128000
+--------------------------------------------------
+ID: openai/gpt-4o-2024-11-20
+  Name: OpenAI: GPT-4o (2024-11-20)
+  Pricing: Input=$2.5000/M, Output=$10.0000/M
+  Context: 128000
+--------------------------------------------------
+ID: openai/gpt-4o-audio-preview
+  Name: OpenAI: GPT-4o Audio
+  Pricing: Input=$2.5000/M, Output=$10.0000/M
+  Context: 128000
+--------------------------------------------------
+ID: openai/gpt-4o-mini
+  Name: OpenAI: GPT-4o-mini
+  Pricing: Input=$0.1500/M, Output=$0.6000/M
+  Context: 128000
+--------------------------------------------------
+ID: openai/gpt-4o-mini-2024-07-18
+  Name: OpenAI: GPT-4o-mini (2024-07-18)
+  Pricing: Input=$0.1500/M, Output=$0.6000/M
+  Context: 128000
+--------------------------------------------------
+ID: openai/gpt-4o-mini-search-preview
+  Name: OpenAI: GPT-4o-mini Search Preview
+  Pricing: Input=$0.1500/M, Output=$0.6000/M
+  Context: 128000
+--------------------------------------------------
+ID: openai/gpt-4o-search-preview
+  Name: OpenAI: GPT-4o Search Preview
+  Pricing: Input=$2.5000/M, Output=$10.0000/M
+  Context: 128000
+--------------------------------------------------
+ID: openai/gpt-5
+  Name: OpenAI: GPT-5
+  Pricing: Input=$1.2500/M, Output=$10.0000/M
+  Context: 400000
+--------------------------------------------------
+ID: openai/gpt-5-chat
+  Name: OpenAI: GPT-5 Chat
+  Pricing: Input=$1.2500/M, Output=$10.0000/M
+  Context: 128000
+--------------------------------------------------
+ID: openai/gpt-5-codex
+  Name: OpenAI: GPT-5 Codex
+  Pricing: Input=$1.2500/M, Output=$10.0000/M
+  Context: 400000
+--------------------------------------------------
+ID: openai/gpt-5-image
+  Name: OpenAI: GPT-5 Image
+  Pricing: Input=$10.0000/M, Output=$10.0000/M
+  Context: 400000
+--------------------------------------------------
+ID: openai/gpt-5-image-mini
+  Name: OpenAI: GPT-5 Image Mini
+  Pricing: Input=$2.5000/M, Output=$2.0000/M
+  Context: 400000
+--------------------------------------------------
+ID: openai/gpt-5-mini
+  Name: OpenAI: GPT-5 Mini
+  Pricing: Input=$0.2500/M, Output=$2.0000/M
+  Context: 400000
+--------------------------------------------------
+ID: openai/gpt-5-nano
+  Name: OpenAI: GPT-5 Nano
+  Pricing: Input=$0.0500/M, Output=$0.4000/M
+  Context: 400000
+--------------------------------------------------
+ID: openai/gpt-5-pro
+  Name: OpenAI: GPT-5 Pro
+  Pricing: Input=$15.0000/M, Output=$120.0000/M
+  Context: 400000
+--------------------------------------------------
+ID: openai/gpt-5.1
+  Name: OpenAI: GPT-5.1
+  Pricing: Input=$1.2500/M, Output=$10.0000/M
+  Context: 400000
+--------------------------------------------------
+ID: openai/gpt-5.1-chat
+  Name: OpenAI: GPT-5.1 Chat
+  Pricing: Input=$1.2500/M, Output=$10.0000/M
+  Context: 128000
+--------------------------------------------------
+ID: openai/gpt-5.1-codex
+  Name: OpenAI: GPT-5.1-Codex
+  Pricing: Input=$1.2500/M, Output=$10.0000/M
+  Context: 400000
+--------------------------------------------------
+ID: openai/gpt-5.1-codex-max
+  Name: OpenAI: GPT-5.1-Codex-Max
+  Pricing: Input=$1.2500/M, Output=$10.0000/M
+  Context: 400000
+--------------------------------------------------
+ID: openai/gpt-5.1-codex-mini
+  Name: OpenAI: GPT-5.1-Codex-Mini
+  Pricing: Input=$0.2500/M, Output=$2.0000/M
+  Context: 400000
+--------------------------------------------------
+ID: openai/gpt-5.2
+  Name: OpenAI: GPT-5.2
+  Pricing: Input=$1.7500/M, Output=$14.0000/M
+  Context: 400000
+--------------------------------------------------
+ID: openai/gpt-5.2-chat
+  Name: OpenAI: GPT-5.2 Chat
+  Pricing: Input=$1.7500/M, Output=$14.0000/M
+  Context: 128000
+--------------------------------------------------
+ID: openai/gpt-5.2-codex
+  Name: OpenAI: GPT-5.2-Codex
+  Pricing: Input=$1.7500/M, Output=$14.0000/M
+  Context: 400000
+--------------------------------------------------
+ID: openai/gpt-5.2-pro
+  Name: OpenAI: GPT-5.2 Pro
+  Pricing: Input=$21.0000/M, Output=$168.0000/M
+  Context: 400000
+--------------------------------------------------
+ID: openai/gpt-5.3-chat
+  Name: OpenAI: GPT-5.3 Chat
+  Pricing: Input=$1.7500/M, Output=$14.0000/M
+  Context: 128000
+--------------------------------------------------
+ID: openai/gpt-5.3-codex
+  Name: OpenAI: GPT-5.3-Codex
+  Pricing: Input=$1.7500/M, Output=$14.0000/M
+  Context: 400000
+--------------------------------------------------
+ID: openai/gpt-5.4
+  Name: OpenAI: GPT-5.4
+  Pricing: Input=$2.5000/M, Output=$15.0000/M
+  Context: 1050000
+--------------------------------------------------
+ID: openai/gpt-5.4-image-2
+  Name: OpenAI: GPT-5.4 Image 2
+  Pricing: Input=$8.0000/M, Output=$15.0000/M
+  Context: 272000
+--------------------------------------------------
+ID: openai/gpt-5.4-mini
+  Name: OpenAI: GPT-5.4 Mini
+  Pricing: Input=$0.7500/M, Output=$4.5000/M
+  Context: 400000
+--------------------------------------------------
+ID: openai/gpt-5.4-nano
+  Name: OpenAI: GPT-5.4 Nano
+  Pricing: Input=$0.2000/M, Output=$1.2500/M
+  Context: 400000
+--------------------------------------------------
+ID: openai/gpt-5.4-pro
+  Name: OpenAI: GPT-5.4 Pro
+  Pricing: Input=$30.0000/M, Output=$180.0000/M
+  Context: 1050000
+--------------------------------------------------
+ID: openai/gpt-5.5
+  Name: OpenAI: GPT-5.5
+  Pricing: Input=$5.0000/M, Output=$30.0000/M
+  Context: 1050000
+--------------------------------------------------
+ID: openai/gpt-5.5-pro
+  Name: OpenAI: GPT-5.5 Pro
+  Pricing: Input=$30.0000/M, Output=$180.0000/M
+  Context: 1050000
+--------------------------------------------------
+ID: openai/gpt-audio
+  Name: OpenAI: GPT Audio
+  Pricing: Input=$2.5000/M, Output=$10.0000/M
+  Context: 128000
+--------------------------------------------------
+ID: openai/gpt-audio-mini
+  Name: OpenAI: GPT Audio Mini
+  Pricing: Input=$0.6000/M, Output=$2.4000/M
+  Context: 128000
+--------------------------------------------------
+ID: openai/gpt-chat-latest
+  Name: OpenAI: GPT Chat Latest
+  Pricing: Input=$5.0000/M, Output=$30.0000/M
+  Context: 400000
+--------------------------------------------------
+ID: openai/gpt-oss-120b
+  Name: OpenAI: gpt-oss-120b
+  Pricing: Input=$0.0390/M, Output=$0.1800/M
+  Context: 131072
+--------------------------------------------------
+ID: openai/gpt-oss-120b:free
+  Name: OpenAI: gpt-oss-120b (free)
+  Pricing: Input=$0.0000/M, Output=$0.0000/M
+  Context: 131072
+--------------------------------------------------
+ID: openai/gpt-oss-20b
+  Name: OpenAI: gpt-oss-20b
+  Pricing: Input=$0.0300/M, Output=$0.1400/M
+  Context: 131072
+--------------------------------------------------
+ID: openai/gpt-oss-20b:free
+  Name: OpenAI: gpt-oss-20b (free)
+  Pricing: Input=$0.0000/M, Output=$0.0000/M
+  Context: 131072
+--------------------------------------------------
+ID: openai/gpt-oss-safeguard-20b
+  Name: OpenAI: gpt-oss-safeguard-20b
+  Pricing: Input=$0.0750/M, Output=$0.3000/M
+  Context: 131072
+--------------------------------------------------
+ID: openai/o1
+  Name: OpenAI: o1
+  Pricing: Input=$15.0000/M, Output=$60.0000/M
+  Context: 200000
+--------------------------------------------------
+ID: openai/o1-pro
+  Name: OpenAI: o1-pro
+  Pricing: Input=$150.0000/M, Output=$600.0000/M
+  Context: 200000
+--------------------------------------------------
+ID: openai/o3
+  Name: OpenAI: o3
+  Pricing: Input=$2.0000/M, Output=$8.0000/M
+  Context: 200000
+--------------------------------------------------
+ID: openai/o3-deep-research
+  Name: OpenAI: o3 Deep Research
+  Pricing: Input=$10.0000/M, Output=$40.0000/M
+  Context: 200000
+--------------------------------------------------
+ID: openai/o3-mini
+  Name: OpenAI: o3 Mini
+  Pricing: Input=$1.1000/M, Output=$4.4000/M
+  Context: 200000
+--------------------------------------------------
+ID: openai/o3-mini-high
+  Name: OpenAI: o3 Mini High
+  Pricing: Input=$1.1000/M, Output=$4.4000/M
+  Context: 200000
+--------------------------------------------------
+ID: openai/o3-pro
+  Name: OpenAI: o3 Pro
+  Pricing: Input=$20.0000/M, Output=$80.0000/M
+  Context: 200000
+--------------------------------------------------
+ID: openai/o4-mini
+  Name: OpenAI: o4 Mini
+  Pricing: Input=$1.1000/M, Output=$4.4000/M
+  Context: 200000
+--------------------------------------------------
+ID: openai/o4-mini-deep-research
+  Name: OpenAI: o4 Mini Deep Research
+  Pricing: Input=$2.0000/M, Output=$8.0000/M
+  Context: 200000
+--------------------------------------------------
+ID: openai/o4-mini-high
+  Name: OpenAI: o4 Mini High
+  Pricing: Input=$1.1000/M, Output=$4.4000/M
+  Context: 200000
+--------------------------------------------------
+ID: qwen/qwen-2.5-72b-instruct
+  Name: Qwen2.5 72B Instruct
+  Pricing: Input=$0.3600/M, Output=$0.4000/M
+  Context: 131072
+--------------------------------------------------
+ID: qwen/qwen-2.5-7b-instruct
+  Name: Qwen: Qwen2.5 7B Instruct
+  Pricing: Input=$0.0400/M, Output=$0.1000/M
+  Context: 131072
+--------------------------------------------------
+ID: qwen/qwen-2.5-coder-32b-instruct
+  Name: Qwen2.5 Coder 32B Instruct
+  Pricing: Input=$0.6600/M, Output=$1.0000/M
+  Context: 128000
+--------------------------------------------------
+ID: qwen/qwen-plus
+  Name: Qwen: Qwen-Plus
+  Pricing: Input=$0.2600/M, Output=$0.7800/M
+  Context: 1000000
+--------------------------------------------------
+ID: qwen/qwen-plus-2025-07-28
+  Name: Qwen: Qwen Plus 0728
+  Pricing: Input=$0.2600/M, Output=$0.7800/M
+  Context: 1000000
+--------------------------------------------------
+ID: qwen/qwen-plus-2025-07-28:thinking
+  Name: Qwen: Qwen Plus 0728 (thinking)
+  Pricing: Input=$0.2600/M, Output=$0.7800/M
+  Context: 1000000
+--------------------------------------------------
+ID: qwen/qwen2.5-vl-72b-instruct
+  Name: Qwen: Qwen2.5 VL 72B Instruct
+  Pricing: Input=$0.2500/M, Output=$0.7500/M
+  Context: 131072
+--------------------------------------------------
+ID: qwen/qwen3-14b
+  Name: Qwen: Qwen3 14B
+  Pricing: Input=$0.1000/M, Output=$0.2400/M
+  Context: 131702
+--------------------------------------------------
+ID: qwen/qwen3-235b-a22b
+  Name: Qwen: Qwen3 235B A22B
+  Pricing: Input=$0.4550/M, Output=$1.8200/M
+  Context: 131072
+--------------------------------------------------
+ID: qwen/qwen3-235b-a22b-2507
+  Name: Qwen: Qwen3 235B A22B Instruct 2507
+  Pricing: Input=$0.0710/M, Output=$0.1000/M
+  Context: 262144
+--------------------------------------------------
+ID: qwen/qwen3-235b-a22b-thinking-2507
+  Name: Qwen: Qwen3 235B A22B Thinking 2507
+  Pricing: Input=$0.1495/M, Output=$1.4950/M
+  Context: 262144
+--------------------------------------------------
+ID: qwen/qwen3-30b-a3b
+  Name: Qwen: Qwen3 30B A3B
+  Pricing: Input=$0.0900/M, Output=$0.4500/M
+  Context: 131072
+--------------------------------------------------
+ID: qwen/qwen3-30b-a3b-instruct-2507
+  Name: Qwen: Qwen3 30B A3B Instruct 2507
+  Pricing: Input=$0.0900/M, Output=$0.3000/M
+  Context: 262144
+--------------------------------------------------
+ID: qwen/qwen3-30b-a3b-thinking-2507
+  Name: Qwen: Qwen3 30B A3B Thinking 2507
+  Pricing: Input=$0.0800/M, Output=$0.4000/M
+  Context: 131072
+--------------------------------------------------
+ID: qwen/qwen3-32b
+  Name: Qwen: Qwen3 32B
+  Pricing: Input=$0.0800/M, Output=$0.2800/M
+  Context: 131072
+--------------------------------------------------
+ID: qwen/qwen3-8b
+  Name: Qwen: Qwen3 8B
+  Pricing: Input=$0.0500/M, Output=$0.4000/M
+  Context: 131072
+--------------------------------------------------
+ID: qwen/qwen3-coder
+  Name: Qwen: Qwen3 Coder 480B A35B
+  Pricing: Input=$0.2200/M, Output=$1.8000/M
+  Context: 1048576
+--------------------------------------------------
+ID: qwen/qwen3-coder-30b-a3b-instruct
+  Name: Qwen: Qwen3 Coder 30B A3B Instruct
+  Pricing: Input=$0.0700/M, Output=$0.2700/M
+  Context: 160000
+--------------------------------------------------
+ID: qwen/qwen3-coder-flash
+  Name: Qwen: Qwen3 Coder Flash
+  Pricing: Input=$0.1950/M, Output=$0.9750/M
+  Context: 1000000
+--------------------------------------------------
+ID: qwen/qwen3-coder-next
+  Name: Qwen: Qwen3 Coder Next
+  Pricing: Input=$0.1100/M, Output=$0.8000/M
+  Context: 262144
+--------------------------------------------------
+ID: qwen/qwen3-coder-plus
+  Name: Qwen: Qwen3 Coder Plus
+  Pricing: Input=$0.6500/M, Output=$3.2500/M
+  Context: 1000000
+--------------------------------------------------
+ID: qwen/qwen3-coder:free
+  Name: Qwen: Qwen3 Coder 480B A35B (free)
+  Pricing: Input=$0.0000/M, Output=$0.0000/M
+  Context: 1048576
+--------------------------------------------------
+ID: qwen/qwen3-max
+  Name: Qwen: Qwen3 Max
+  Pricing: Input=$0.7800/M, Output=$3.9000/M
+  Context: 262144
+--------------------------------------------------
+ID: qwen/qwen3-max-thinking
+  Name: Qwen: Qwen3 Max Thinking
+  Pricing: Input=$0.7800/M, Output=$3.9000/M
+  Context: 262144
+--------------------------------------------------
+ID: qwen/qwen3-next-80b-a3b-instruct
+  Name: Qwen: Qwen3 Next 80B A3B Instruct
+  Pricing: Input=$0.0900/M, Output=$1.1000/M
+  Context: 262144
+--------------------------------------------------
+ID: qwen/qwen3-next-80b-a3b-instruct:free
+  Name: Qwen: Qwen3 Next 80B A3B Instruct (free)
+  Pricing: Input=$0.0000/M, Output=$0.0000/M
+  Context: 262144
+--------------------------------------------------
+ID: qwen/qwen3-next-80b-a3b-thinking
+  Name: Qwen: Qwen3 Next 80B A3B Thinking
+  Pricing: Input=$0.0975/M, Output=$0.7800/M
+  Context: 262144
+--------------------------------------------------
+ID: qwen/qwen3-vl-235b-a22b-instruct
+  Name: Qwen: Qwen3 VL 235B A22B Instruct
+  Pricing: Input=$0.2000/M, Output=$0.8800/M
+  Context: 262144
+--------------------------------------------------
+ID: qwen/qwen3-vl-235b-a22b-thinking
+  Name: Qwen: Qwen3 VL 235B A22B Thinking
+  Pricing: Input=$0.2600/M, Output=$2.6000/M
+  Context: 131072
+--------------------------------------------------
+ID: qwen/qwen3-vl-30b-a3b-instruct
+  Name: Qwen: Qwen3 VL 30B A3B Instruct
+  Pricing: Input=$0.1300/M, Output=$0.5200/M
+  Context: 262144
+--------------------------------------------------
+ID: qwen/qwen3-vl-30b-a3b-thinking
+  Name: Qwen: Qwen3 VL 30B A3B Thinking
+  Pricing: Input=$0.1300/M, Output=$1.5600/M
+  Context: 131072
+--------------------------------------------------
+ID: qwen/qwen3-vl-32b-instruct
+  Name: Qwen: Qwen3 VL 32B Instruct
+  Pricing: Input=$0.1040/M, Output=$0.4160/M
+  Context: 262144
+--------------------------------------------------
+ID: qwen/qwen3-vl-8b-instruct
+  Name: Qwen: Qwen3 VL 8B Instruct
+  Pricing: Input=$0.0800/M, Output=$0.5000/M
+  Context: 256000
+--------------------------------------------------
+ID: qwen/qwen3-vl-8b-thinking
+  Name: Qwen: Qwen3 VL 8B Thinking
+  Pricing: Input=$0.1170/M, Output=$1.3650/M
+  Context: 256000
+--------------------------------------------------
+ID: qwen/qwen3.5-122b-a10b
+  Name: Qwen: Qwen3.5-122B-A10B
+  Pricing: Input=$0.2600/M, Output=$2.0800/M
+  Context: 262144
+--------------------------------------------------
+ID: qwen/qwen3.5-27b
+  Name: Qwen: Qwen3.5-27B
+  Pricing: Input=$0.1950/M, Output=$1.5600/M
+  Context: 262144
+--------------------------------------------------
+ID: qwen/qwen3.5-35b-a3b
+  Name: Qwen: Qwen3.5-35B-A3B
+  Pricing: Input=$0.1390/M, Output=$1.0000/M
+  Context: 262144
+--------------------------------------------------
+ID: qwen/qwen3.5-397b-a17b
+  Name: Qwen: Qwen3.5 397B A17B
+  Pricing: Input=$0.3900/M, Output=$2.3400/M
+  Context: 262144
+--------------------------------------------------
+ID: qwen/qwen3.5-9b
+  Name: Qwen: Qwen3.5-9B
+  Pricing: Input=$0.0400/M, Output=$0.1500/M
+  Context: 262144
+--------------------------------------------------
+ID: qwen/qwen3.5-flash-02-23
+  Name: Qwen: Qwen3.5-Flash
+  Pricing: Input=$0.0650/M, Output=$0.2600/M
+  Context: 1000000
+--------------------------------------------------
+ID: qwen/qwen3.5-plus-02-15
+  Name: Qwen: Qwen3.5 Plus 2026-02-15
+  Pricing: Input=$0.2600/M, Output=$1.5600/M
+  Context: 1000000
+--------------------------------------------------
+ID: qwen/qwen3.5-plus-20260420
+  Name: Qwen: Qwen3.5 Plus 2026-04-20
+  Pricing: Input=$0.3000/M, Output=$1.8000/M
+  Context: 1000000
+--------------------------------------------------
+ID: qwen/qwen3.6-27b
+  Name: Qwen: Qwen3.6 27B
+  Pricing: Input=$0.3000/M, Output=$3.2000/M
+  Context: 262144
+--------------------------------------------------
+ID: qwen/qwen3.6-35b-a3b
+  Name: Qwen: Qwen3.6 35B A3B
+  Pricing: Input=$0.1500/M, Output=$1.0000/M
+  Context: 262144
+--------------------------------------------------
+ID: qwen/qwen3.6-flash
+  Name: Qwen: Qwen3.6 Flash
+  Pricing: Input=$0.1875/M, Output=$1.1250/M
+  Context: 1000000
+--------------------------------------------------
+ID: qwen/qwen3.6-max-preview
+  Name: Qwen: Qwen3.6 Max Preview
+  Pricing: Input=$1.0400/M, Output=$6.2400/M
+  Context: 262144
+--------------------------------------------------
+ID: qwen/qwen3.6-plus
+  Name: Qwen: Qwen3.6 Plus
+  Pricing: Input=$0.3250/M, Output=$1.9500/M
+  Context: 1000000
+--------------------------------------------------
+ID: qwen/qwen3.7-max
+  Name: Qwen: Qwen3.7 Max
+  Pricing: Input=$2.5000/M, Output=$7.5000/M
+  Context: 1000000
+--------------------------------------------------
+ID: stepfun/step-3.5-flash
+  Name: StepFun: Step 3.5 Flash
+  Pricing: Input=$0.0900/M, Output=$0.3000/M
+  Context: 262144
+--------------------------------------------------
+ID: tencent/hunyuan-a13b-instruct
+  Name: Tencent: Hunyuan A13B Instruct
+  Pricing: Input=$0.1400/M, Output=$0.5700/M
+  Context: 131072
+--------------------------------------------------
+ID: tencent/hy3-preview
+  Name: Tencent: Hy3 preview
+  Pricing: Input=$0.0660/M, Output=$0.2600/M
+  Context: 262144
+--------------------------------------------------
+ID: ~anthropic/claude-haiku-latest
+  Name: Anthropic Claude Haiku Latest
+  Pricing: Input=$1.0000/M, Output=$5.0000/M
+  Context: 200000
+--------------------------------------------------
+ID: ~anthropic/claude-opus-latest
+  Name: Anthropic: Claude Opus Latest
+  Pricing: Input=$5.0000/M, Output=$25.0000/M
+  Context: 1000000
+--------------------------------------------------
+ID: ~anthropic/claude-sonnet-latest
+  Name: Anthropic Claude Sonnet Latest
+  Pricing: Input=$3.0000/M, Output=$15.0000/M
+  Context: 1000000
+--------------------------------------------------
+ID: ~google/gemini-flash-latest
+  Name: Google Gemini Flash Latest
+  Pricing: Input=$1.5000/M, Output=$9.0000/M
+  Context: 1048576
+--------------------------------------------------
+ID: ~google/gemini-pro-latest
+  Name: Google Gemini Pro Latest
+  Pricing: Input=$2.0000/M, Output=$12.0000/M
+  Context: 1048576
+--------------------------------------------------
+ID: ~openai/gpt-latest
+  Name: OpenAI GPT Latest
+  Pricing: Input=$5.0000/M, Output=$30.0000/M
+  Context: 1050000
+--------------------------------------------------
+ID: ~openai/gpt-mini-latest
+  Name: OpenAI GPT Mini Latest
+  Pricing: Input=$0.7500/M, Output=$4.5000/M
+  Context: 400000
+--------------------------------------------------
