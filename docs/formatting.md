@@ -1,6 +1,6 @@
 # Executive Memo Formatting Standards
 
-This document establishes the strict markdown formatting, typography, and layout rules for enterprise AI strategy memos, derived from [20260520_FDE_Evolution_Memo_vSHARED.md](file:///f:/AIML%20projects/biotech-memo/reference/20260520_FDE_Evolution_Memo_vSHARED.md). 
+This document establishes the strict markdown formatting, typography, and layout rules for enterprise AI strategy memos, derived from [20260520_FDE_Evolution_Memo_vSHARED.md](file:///f:/AIML%20projects/token-inflation-memo/reference/20260520_FDE_Evolution_Memo_vSHARED.md). 
 
 All generated memos must strictly adhere to these guidelines to ensure a premium, publisher-grade aesthetic.
 

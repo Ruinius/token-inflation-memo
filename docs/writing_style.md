@@ -1,6 +1,6 @@
 # Writing Style Guidelines
 
-This document outlines the professional writing style, tone, and structural guidelines for enterprise strategy memos, synthesized directly from the structural and stylistic patterns of our primary reference document: [20260520_FDE_Evolution_Memo_vSHARED.md](file:///f:/AIML%20projects/biotech-memo/reference/20260520_FDE_Evolution_Memo_vSHARED.md).
+This document outlines the professional writing style, tone, and structural guidelines for enterprise strategy memos, synthesized directly from the structural and stylistic patterns of our primary reference document: [20260520_FDE_Evolution_Memo_vSHARED.md](file:///f:/AIML%20projects/token-inflation-memo/reference/20260520_FDE_Evolution_Memo_vSHARED.md).
 
 > **Important Note:** This guide is strictly a stylistic and structural reference. It does NOT contribute factual data, research claims, or operational arguments. All memo content, metrics, and domain-specific frameworks must be derived exclusively from the approved outline (`output/outline.md`) and the synthesized research files (`research/`).
 

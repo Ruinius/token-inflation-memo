@@ -1,6 +1,6 @@
 # Antigravity Agent Guidelines & Project Index
 
-Welcome, Agent. This repository is dedicated to the research, compilation, and production of premium, operator-grade enterprise strategy memos. Currently, our primary focus is the **AI Forward Deployed Engineering (FDE) Evolution Memo**.
+Welcome, Agent. This repository is dedicated to the research, compilation, and production of premium, operator-grade enterprise strategy memos. Currently, our primary focus is the **LLM Token Price Inflation vs. Performance Improvements Strategy Memo**.
 
 ---
 
@@ -18,7 +18,7 @@ token-inflation-memo/
 ├── inputs/                            # Primary customer-provided source files (PDFs, text, manuals)
 │   └── .gitkeep                       # Keep directory structure in Git
 ├── reference/                         # Shared reference documents and gold standard memos
-│   └── 20260520_FDE_Evolution_Memo_vSHARED.md # Baseline reference memo representing the target standard
+│   └── 20260520_FDE_Evolution_Memo_vSHARED.md # Baseline reference memo representing the target writing style and formatting standard
 ├── research/                          # Source-level research documents, verbatim quotes, and notes
 │   ├── china_performance_improvements.md # Research findings on China model performance improvements
 │   ├── china_token_price_inflation.md # Research findings on China token pricing dynamics
@@ -54,9 +54,9 @@ If your task is to research and draft a memo, adhere strictly to the workflow sp
 3. **Primary Inputs**: Scan `inputs/` and extract critical facts using `read_docx.py`/`read_pdf.py` or standard reads.
 4. **Target Research**: Execute web/API research, writing findings to `research/<source>.md` with short summaries and raw verbatim excerpts.
 5. **Outline Alignment**: Propose/confirm an outline in `output/outline.md` and get user approval before writing.
-6. **Drafting**: Create the draft in `output/` (e.g. `output/AI_FDE_Memo_Draft.md`).
+6. **Drafting**: Create the draft in `output/` (e.g. `output/LLM_Token_Inflation_Memo_Draft.md`).
     - **CRITICAL FORMATTING RULE**: Strictly avoid standard dividers (`---`) or GitHub-style alerts (`[!IMPORTANT]`, `[!NOTE]`, etc.) in final drafts. Use simple blockquotes (`>`) to emphasize profiles or key statements, and styled tables for comparisons.
-7. **Exporting**: Convert the markdown draft using `uv run python skills/scripts/export_docx.py` and `uv run python skills/scripts/export_pdf.py`. Never overwrite reference/shared memos.
+7. **Exporting**: Convert the markdown draft using `uv run python skills/scripts/export_docx.py` and `uv run python skills/scripts/export_pdf.py`. Never overwrite style reference memos.
 
 ---
 
